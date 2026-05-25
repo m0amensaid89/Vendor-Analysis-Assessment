@@ -1,0 +1,3604 @@
+{
+  "meta": {
+    "vendorCount": 386,
+    "totalAnnualSpendUSD": 7887359,
+    "totalEstimatedAnnualSavingsUSD": 1803088,
+    "savingsAsPercentOfSpend": 22.9,
+    "spendByDepartment": {
+      "Sales": 3211624,
+      "Real Estate": 1045463,
+      "Finance": 901888,
+      "HR": 761363,
+      "IT": 666379,
+      "G&A": 638145,
+      "Marketing": 312409,
+      "Operations": 211892,
+      "Other": 100618,
+      "Engineering": 37578
+    },
+    "spendByRecommendation": {
+      "Optimize": 4713539,
+      "Consolidate": 3125592,
+      "Terminate": 48228
+    },
+    "duplicateClusters": [
+      {
+        "key": "navan",
+        "vendors": [
+          "Navan (Tripactions Inc)",
+          "Navan, Inc"
+        ]
+      },
+      {
+        "key": "amazon",
+        "vendors": [
+          "Amazon Web Services Llc",
+          "Amazon Web Services Inc.",
+          "Amazon (Aus)"
+        ]
+      },
+      {
+        "key": "hrvatski",
+        "vendors": [
+          "Hrvatski Telekom D.D.",
+          "Hrvatski Nezavisnici Izvoznici Softvera"
+        ]
+      },
+      {
+        "key": "grad",
+        "vendors": [
+          "Grad Zagreb, Gradski Ured Za Prostorno Ureä‘Enje,..",
+          "Grad Split"
+        ]
+      },
+      {
+        "key": "catering",
+        "vendors": [
+          "Catering Muring",
+          "Catering Iviä‡ D.O.O."
+        ]
+      },
+      {
+        "key": "studentski",
+        "vendors": [
+          "Studentski Centar - Split",
+          "Studentski Centar Karlovac"
+        ]
+      },
+      {
+        "key": "obrt",
+        "vendors": [
+          "Obrt Sjaj Sunca",
+          "Obrt Za Ugostiteljstvo Mirakul"
+        ]
+      },
+      {
+        "key": "allianz",
+        "vendors": [
+          "Allianz Australia Workers' Compensation (Victoria) Limited",
+          "Allianz Wa"
+        ]
+      },
+      {
+        "key": "acclime",
+        "vendors": [
+          "Acclime Corporate Services",
+          "Acclime Usa, Inc"
+        ]
+      },
+      {
+        "key": "australian",
+        "vendors": [
+          "Australian Payroll Professionals Pty Ltd",
+          "Australian Taxation Office (Ato)"
+        ]
+      },
+      {
+        "key": "apple",
+        "vendors": [
+          "Apple Retail Uk Ltd",
+          "Apple Pty Ltd",
+          "Apple Distribution International Ltd",
+          "Apple - Amer"
+        ]
+      },
+      {
+        "key": "hotel",
+        "vendors": [
+          "Hotel Zonar",
+          "Hotel Laguna D.D."
+        ]
+      },
+      {
+        "key": "ustanova",
+        "vendors": [
+          "Ustanova Za Zdravstvenu Skrb P.P.",
+          "Ustanova Za Medicinu Rada I Sporta Dr. Novacki"
+        ]
+      },
+      {
+        "key": "specijalisticka",
+        "vendors": [
+          "Specijalisticka Ordinacija Medicine Rada I Sporta Ina Kardos",
+          "Specijalisticka Ordinacija Medicine Rada Helena Blazic"
+        ]
+      }
+    ]
+  },
+  "vendors": [
+    {
+      "vendorName": "Salesforce Uk Ltd-Uk",
+      "annualSpendUSD": 3117226,
+      "department": "Sales",
+      "description": "CRM platform (sales/service cloud)",
+      "recommendation": "Optimize",
+      "rationale": "Largest single line item ($3.1M). Renegotiate enterprise agreement, audit unused seats/clouds, consider edition downgrade for non-power users.",
+      "estimatedAnnualSavingsUSD": 623445
+    },
+    {
+      "vendorName": "Navan (Tripactions Inc)",
+      "annualSpendUSD": 357984,
+      "department": "G&A",
+      "description": "Corporate travel & expense management (Navan/TripActions)",
+      "recommendation": "Consolidate",
+      "rationale": "Two Navan entities billed separately (Tripactions Inc + Navan Inc). Consolidate to single global contract; enforce policy compliance to reduce T&E volume.",
+      "estimatedAnnualSavingsUSD": 53698
+    },
+    {
+      "vendorName": "Bdo Llp",
+      "annualSpendUSD": 343081,
+      "department": "Finance",
+      "description": "Big-4-adjacent audit/tax/advisory firm",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Tier-1 accountancy firms engaged (BDO, RSM, Grant Thornton, PwC, Crowe). Consolidate to 1-2 firms via competitive RFP.",
+      "estimatedAnnualSavingsUSD": 85770
+    },
+    {
+      "vendorName": "Tog Uk Properties Limited",
+      "annualSpendUSD": 263821,
+      "department": "Real Estate",
+      "description": "Flex office landlord (The Office Group)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlaps with WeWork & other flex space. Rationalize to single FM partner.",
+      "estimatedAnnualSavingsUSD": 79146
+    },
+    {
+      "vendorName": "Cloudcrossing Bvba",
+      "annualSpendUSD": 208675,
+      "department": "IT",
+      "description": "AWS reseller / cloud MSP",
+      "recommendation": "Optimize",
+      "rationale": "Reseller margin on AWS; negotiate direct EDP with AWS or competitive MSP bid.",
+      "estimatedAnnualSavingsUSD": 41735
+    },
+    {
+      "vendorName": "Zagrebtower D.O.O.",
+      "annualSpendUSD": 183754,
+      "department": "Real Estate",
+      "description": "Office lease - Zagreb HQ",
+      "recommendation": "Optimize",
+      "rationale": "Renegotiate at next break clause; sublet excess if hybrid utilization low.",
+      "estimatedAnnualSavingsUSD": 27563
+    },
+    {
+      "vendorName": "Innovent Spaces Private Limited",
+      "annualSpendUSD": 147348,
+      "department": "Real Estate",
+      "description": "Coworking / managed office",
+      "recommendation": "Consolidate",
+      "rationale": "Flex office overlap. Consolidate into FM partner agreement.",
+      "estimatedAnnualSavingsUSD": 44204
+    },
+    {
+      "vendorName": "Weking D.O.O.",
+      "annualSpendUSD": 144093,
+      "department": "Real Estate",
+      "description": "Coworking / managed office",
+      "recommendation": "Consolidate",
+      "rationale": "Flex office overlap. Consolidate into FM partner agreement.",
+      "estimatedAnnualSavingsUSD": 43228
+    },
+    {
+      "vendorName": "Jensten Insurance Brokers",
+      "annualSpendUSD": 142700,
+      "department": "HR",
+      "description": "Insurance broker (Jensten)",
+      "recommendation": "Consolidate",
+      "rationale": "Broker fee - consolidate broker relationship and re-market policies.",
+      "estimatedAnnualSavingsUSD": 28540
+    },
+    {
+      "vendorName": "Gpt Space & Co",
+      "annualSpendUSD": 133507,
+      "department": "Real Estate",
+      "description": "Coworking / managed office",
+      "recommendation": "Consolidate",
+      "rationale": "Flex office overlap. Consolidate into FM partner agreement.",
+      "estimatedAnnualSavingsUSD": 40052
+    },
+    {
+      "vendorName": "Aetna Life And Casualty Ltd",
+      "annualSpendUSD": 124661,
+      "department": "HR",
+      "description": "Health insurance carrier (Aetna)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple health carriers (Aetna/Bupa/Cigna/Allianz/Care/ICICI). Consolidate to 1-2 global carriers via broker RFP.",
+      "estimatedAnnualSavingsUSD": 22439
+    },
+    {
+      "vendorName": "Rsm Uk Corporate Finance Llp",
+      "annualSpendUSD": 117078,
+      "department": "Finance",
+      "description": "Corporate finance / audit advisory",
+      "recommendation": "Consolidate",
+      "rationale": "Overlaps with BDO/Grant Thornton/PwC. Consolidate audit & tax to 1-2 firms.",
+      "estimatedAnnualSavingsUSD": 29270
+    },
+    {
+      "vendorName": "Amazon Web Services Llc",
+      "annualSpendUSD": 106399,
+      "department": "IT",
+      "description": "Public cloud infrastructure (AWS)",
+      "recommendation": "Optimize",
+      "rationale": "Multiple AWS billing entities (LLC + Inc). Consolidate accounts under Organizations, purchase Savings Plans/RIs, FinOps review.",
+      "estimatedAnnualSavingsUSD": 26600
+    },
+    {
+      "vendorName": "Telefonica Global Services Gmbh",
+      "annualSpendUSD": 89880,
+      "department": "IT",
+      "description": "Global telecom (Telefonica)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple telco vendors (Telefonica/BT/T-Mobile/Vodafone/Starhub/Telemach). Consolidate to 1-2 global carriers.",
+      "estimatedAnnualSavingsUSD": 17976
+    },
+    {
+      "vendorName": "Hr Solution International Gmbh",
+      "annualSpendUSD": 80823,
+      "department": "HR",
+      "description": "EOR / global payroll provider",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple HR Solution entities (GmbH, AG). Consolidate to single EOR (or Deel/Remote).",
+      "estimatedAnnualSavingsUSD": 16165
+    },
+    {
+      "vendorName": "4I Advisory Services",
+      "annualSpendUSD": 71860,
+      "department": "Finance",
+      "description": "India tax & corporate advisory",
+      "recommendation": "Consolidate",
+      "rationale": "India advisory - consolidate with global tax provider.",
+      "estimatedAnnualSavingsUSD": 14372
+    },
+    {
+      "vendorName": "Bisley Law Ltd",
+      "annualSpendUSD": 67414,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 13483
+    },
+    {
+      "vendorName": "Infosys",
+      "annualSpendUSD": 66570,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 19971
+    },
+    {
+      "vendorName": "Big Frontier Pty Ltd (Cult Of Monday)",
+      "annualSpendUSD": 66131,
+      "department": "Marketing",
+      "description": "Marketing / creative / PR agency",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - consolidate to lead agency-of-record.",
+      "estimatedAnnualSavingsUSD": 19839
+    },
+    {
+      "vendorName": "Harmonic Group Limited",
+      "annualSpendUSD": 65418,
+      "department": "Marketing",
+      "description": "Marketing / creative / PR agency",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - consolidate to lead agency-of-record.",
+      "estimatedAnnualSavingsUSD": 19625
+    },
+    {
+      "vendorName": "Wework Singapore Pte. Ltd.",
+      "annualSpendUSD": 64373,
+      "department": "Real Estate",
+      "description": "Coworking / flex office (WeWork)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple flex office providers (WeWork/TOG/Gpt Space/Common Desk/Innovent/Tog/Work Easy/Weking). Consolidate to single global FM partner; rightsize footprint to post-COVID utilization.",
+      "estimatedAnnualSavingsUSD": 19312
+    },
+    {
+      "vendorName": "Cloud Technology Solutions Ltd",
+      "annualSpendUSD": 60661,
+      "department": "IT",
+      "description": "Google Cloud / Workspace reseller",
+      "recommendation": "Optimize",
+      "rationale": "Reseller margin - go direct or competitive bid.",
+      "estimatedAnnualSavingsUSD": 9099
+    },
+    {
+      "vendorName": "Navan, Inc",
+      "annualSpendUSD": 57929,
+      "department": "G&A",
+      "description": "Corporate travel & expense management (Navan/TripActions)",
+      "recommendation": "Consolidate",
+      "rationale": "Two Navan entities billed separately (Tripactions Inc + Navan Inc). Consolidate to single global contract; enforce policy compliance to reduce T&E volume.",
+      "estimatedAnnualSavingsUSD": 8689
+    },
+    {
+      "vendorName": "Tmforum",
+      "annualSpendUSD": 57560,
+      "department": "Marketing",
+      "description": "Industry association / events (TM Forum)",
+      "recommendation": "Optimize",
+      "rationale": "Duplicate memberships across entities. Consolidate to single corporate membership.",
+      "estimatedAnnualSavingsUSD": 28780
+    },
+    {
+      "vendorName": "Linkedin Ireland Limited",
+      "annualSpendUSD": 55573,
+      "department": "Sales",
+      "description": "LinkedIn Sales Navigator / Ads",
+      "recommendation": "Optimize",
+      "rationale": "Audit Sales Nav seats; consolidate ad spend.",
+      "estimatedAnnualSavingsUSD": 8336
+    },
+    {
+      "vendorName": "Kimble Applications Ltd",
+      "annualSpendUSD": 52825,
+      "department": "Finance",
+      "description": "PSA / services automation (Kimble)",
+      "recommendation": "Optimize",
+      "rationale": "Validate value vs Salesforce-native PSA.",
+      "estimatedAnnualSavingsUSD": 10565
+    },
+    {
+      "vendorName": "Sage Uk Limited",
+      "annualSpendUSD": 46895,
+      "department": "HR",
+      "description": "Payroll / HRIS (Sage)",
+      "recommendation": "Optimize",
+      "rationale": "Right-size modules; consider modern alternative if multi-country.",
+      "estimatedAnnualSavingsUSD": 7034
+    },
+    {
+      "vendorName": "Grant Thornton",
+      "annualSpendUSD": 46539,
+      "department": "Finance",
+      "description": "Audit, tax and advisory firm",
+      "recommendation": "Consolidate",
+      "rationale": "Overlapping audit/advisory coverage. Bundle with primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 11635
+    },
+    {
+      "vendorName": "SveuäIliå¡Te U Zagrebu, Studentski Centar",
+      "annualSpendUSD": 44299,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 13290
+    },
+    {
+      "vendorName": "Ss&C Intralinks Inc",
+      "annualSpendUSD": 39966,
+      "department": "Finance",
+      "description": "Virtual data room (Intralinks)",
+      "recommendation": "Optimize",
+      "rationale": "M&A-related; cancel post-close.",
+      "estimatedAnnualSavingsUSD": 19983
+    },
+    {
+      "vendorName": "Veniture D.O.O.",
+      "annualSpendUSD": 39342,
+      "department": "Real Estate",
+      "description": "Coworking / managed office",
+      "recommendation": "Consolidate",
+      "rationale": "Flex office overlap. Consolidate into FM partner agreement.",
+      "estimatedAnnualSavingsUSD": 11803
+    },
+    {
+      "vendorName": "Accutrainee Limited",
+      "annualSpendUSD": 38841,
+      "department": "HR",
+      "description": "Recruitment agency / contractor placement",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - reduce to preferred panel (2-3) with fee caps.",
+      "estimatedAnnualSavingsUSD": 9710
+    },
+    {
+      "vendorName": "Mason Frank International Ltd",
+      "annualSpendUSD": 38148,
+      "department": "HR",
+      "description": "Recruitment agency / contractor placement",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - reduce to preferred panel (2-3) with fee caps.",
+      "estimatedAnnualSavingsUSD": 9537
+    },
+    {
+      "vendorName": "Houlihan Lokey Advisors, Llc",
+      "annualSpendUSD": 37461,
+      "department": "Finance",
+      "description": "Investment banking / M&A advisory",
+      "recommendation": "Optimize",
+      "rationale": "Transaction advisory - one-time or deal-related. Validate ongoing need post-acquisition.",
+      "estimatedAnnualSavingsUSD": 18731
+    },
+    {
+      "vendorName": "Vector Capital Management Lp",
+      "annualSpendUSD": 32427,
+      "department": "Finance",
+      "description": "Capital markets / M&A advisory",
+      "recommendation": "Optimize",
+      "rationale": "Deal-related advisory; re-scope post-close.",
+      "estimatedAnnualSavingsUSD": 16214
+    },
+    {
+      "vendorName": "Hubspot Ireland Limited",
+      "annualSpendUSD": 32187,
+      "department": "Marketing",
+      "description": "CRM / marketing automation (HubSpot)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlaps with Salesforce. Consolidate to single CRM/marketing automation stack.",
+      "estimatedAnnualSavingsUSD": 16094
+    },
+    {
+      "vendorName": "Nefron - Obrt Za Poslovne Usluge",
+      "annualSpendUSD": 30614,
+      "department": "Operations",
+      "description": "Croatia long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Validate active engagement.",
+      "estimatedAnnualSavingsUSD": 9184
+    },
+    {
+      "vendorName": "Planful, Inc.",
+      "annualSpendUSD": 27741,
+      "department": "Finance",
+      "description": "FP&A planning software (Planful)",
+      "recommendation": "Optimize",
+      "rationale": "Audit seat count; validate value vs alternatives.",
+      "estimatedAnnualSavingsUSD": 4161
+    },
+    {
+      "vendorName": "Cognism Limited",
+      "annualSpendUSD": 27013,
+      "department": "Sales",
+      "description": "B2B prospect data (Cognism)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Lusha/LinkedIn Sales Nav/ZoomInfo - pick one.",
+      "estimatedAnnualSavingsUSD": 13507
+    },
+    {
+      "vendorName": "Uberflip",
+      "annualSpendUSD": 26091,
+      "department": "Marketing",
+      "description": "Content experience platform",
+      "recommendation": "Terminate",
+      "rationale": "Low-value standalone content hub; replace with native CMS.",
+      "estimatedAnnualSavingsUSD": 20873
+    },
+    {
+      "vendorName": "Agram Life Osiguranje D.O.O.",
+      "annualSpendUSD": 24952,
+      "department": "HR",
+      "description": "Life insurance / benefits consulting",
+      "recommendation": "Consolidate",
+      "rationale": "Bundle benefits brokerage with primary HR advisor.",
+      "estimatedAnnualSavingsUSD": 3743
+    },
+    {
+      "vendorName": "Google Ireland Limited",
+      "annualSpendUSD": 24798,
+      "department": "IT",
+      "description": "Google Workspace / Ads",
+      "recommendation": "Optimize",
+      "rationale": "Right-size Workspace tier; reclaim inactive licenses.",
+      "estimatedAnnualSavingsUSD": 3720
+    },
+    {
+      "vendorName": "Zuric I Partneri Odvjetnicko Drustvo D.O.O.",
+      "annualSpendUSD": 24135,
+      "department": "G&A",
+      "description": "Croatia local legal counsel",
+      "recommendation": "Consolidate",
+      "rationale": "Local counsel; fold into regional panel.",
+      "estimatedAnnualSavingsUSD": 3620
+    },
+    {
+      "vendorName": "Care Health Insurance Company Limited",
+      "annualSpendUSD": 24045,
+      "department": "HR",
+      "description": "India health/life insurance carrier",
+      "recommendation": "Consolidate",
+      "rationale": "India insurance overlap - consolidate to single India carrier.",
+      "estimatedAnnualSavingsUSD": 3607
+    },
+    {
+      "vendorName": "New Star Networks(Nsn)",
+      "annualSpendUSD": 23887,
+      "department": "IT",
+      "description": "VoIP / managed telecom",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple voice providers - consolidate to single UCaaS.",
+      "estimatedAnnualSavingsUSD": 7166
+    },
+    {
+      "vendorName": "Bupa- Supplier",
+      "annualSpendUSD": 22800,
+      "department": "HR",
+      "description": "Health insurance carrier (Bupa)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlapping medical coverage with Aetna/Cigna - consolidate to 1-2 carriers.",
+      "estimatedAnnualSavingsUSD": 4104
+    },
+    {
+      "vendorName": "Shree Info System Solutions Pvt Ltd",
+      "annualSpendUSD": 22275,
+      "department": "IT",
+      "description": "India IT systems integrator",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple India IT vendors; consolidate.",
+      "estimatedAnnualSavingsUSD": 4455
+    },
+    {
+      "vendorName": "Technet It Recruitment",
+      "annualSpendUSD": 21952,
+      "department": "HR",
+      "description": "Recruitment agency / contractor placement",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - reduce to preferred panel (2-3) with fee caps.",
+      "estimatedAnnualSavingsUSD": 5488
+    },
+    {
+      "vendorName": "Mightyhive Ltd",
+      "annualSpendUSD": 19042,
+      "department": "Marketing",
+      "description": "Programmatic media agency",
+      "recommendation": "Optimize",
+      "rationale": "Re-bid; consolidate media buying.",
+      "estimatedAnnualSavingsUSD": 3808
+    },
+    {
+      "vendorName": "Cedar Recruitment Ltd",
+      "annualSpendUSD": 18537,
+      "department": "HR",
+      "description": "Recruitment agency / contractor placement",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - reduce to preferred panel (2-3) with fee caps.",
+      "estimatedAnnualSavingsUSD": 4634
+    },
+    {
+      "vendorName": "Eurofast International Ltd-Greec",
+      "annualSpendUSD": 18164,
+      "department": "Finance",
+      "description": "Regional tax & compliance advisory (Greece)",
+      "recommendation": "Consolidate",
+      "rationale": "Consolidate under global tax services contract.",
+      "estimatedAnnualSavingsUSD": 3633
+    },
+    {
+      "vendorName": "Hrvatski Telekom D.D.",
+      "annualSpendUSD": 18084,
+      "department": "IT",
+      "description": "Croatia telecom carrier",
+      "recommendation": "Consolidate",
+      "rationale": "Local carrier; fold into global telco RFP.",
+      "estimatedAnnualSavingsUSD": 2713
+    },
+    {
+      "vendorName": "Sodexo Svc India Private Limited",
+      "annualSpendUSD": 17810,
+      "department": "HR",
+      "description": "Employee meal vouchers / benefits (India/EU)",
+      "recommendation": "Optimize",
+      "rationale": "Validate benefit utilization vs tax efficiency.",
+      "estimatedAnnualSavingsUSD": 1781
+    },
+    {
+      "vendorName": "Peakon Aps",
+      "annualSpendUSD": 17108,
+      "department": "HR",
+      "description": "Employee engagement survey (Peakon)",
+      "recommendation": "Optimize",
+      "rationale": "Validate ROI; renew with multi-year discount.",
+      "estimatedAnnualSavingsUSD": 2566
+    },
+    {
+      "vendorName": "Plus Your Business Ltd",
+      "annualSpendUSD": 17074,
+      "department": "Marketing",
+      "description": "Local marketing services",
+      "recommendation": "Terminate",
+      "rationale": "Niche local marketing - low strategic value.",
+      "estimatedAnnualSavingsUSD": 13659
+    },
+    {
+      "vendorName": "Benefit Systems D.O.O.",
+      "annualSpendUSD": 16900,
+      "department": "HR",
+      "description": "Employee meal vouchers / benefits (India/EU)",
+      "recommendation": "Optimize",
+      "rationale": "Validate benefit utilization vs tax efficiency.",
+      "estimatedAnnualSavingsUSD": 1690
+    },
+    {
+      "vendorName": "Smart Group Services D.O.O.",
+      "annualSpendUSD": 16438,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 4931
+    },
+    {
+      "vendorName": "Jones Lang Lasalle (Nsw) Pty Ltd",
+      "annualSpendUSD": 16274,
+      "department": "Real Estate",
+      "description": "Property / facilities management broker",
+      "recommendation": "Consolidate",
+      "rationale": "Designate single global FM partner.",
+      "estimatedAnnualSavingsUSD": 2441
+    },
+    {
+      "vendorName": "Workato, Inc.",
+      "annualSpendUSD": 16101,
+      "department": "IT",
+      "description": "iPaaS / integration (Workato)",
+      "recommendation": "Optimize",
+      "rationale": "Validate recipe usage and active connectors.",
+      "estimatedAnnualSavingsUSD": 3220
+    },
+    {
+      "vendorName": "Konzum Plus D.O.O.",
+      "annualSpendUSD": 15684,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 4705
+    },
+    {
+      "vendorName": "Westbrook Advisers",
+      "annualSpendUSD": 15360,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 3072
+    },
+    {
+      "vendorName": "Work Easy Space Solutions Private Limited",
+      "annualSpendUSD": 14913,
+      "department": "Real Estate",
+      "description": "Coworking / managed office",
+      "recommendation": "Consolidate",
+      "rationale": "Flex office overlap. Consolidate into FM partner agreement.",
+      "estimatedAnnualSavingsUSD": 4474
+    },
+    {
+      "vendorName": "Taxstudio, Ltd.",
+      "annualSpendUSD": 14642,
+      "department": "Finance",
+      "description": "Tax compliance advisor",
+      "recommendation": "Consolidate",
+      "rationale": "Sub-scale tax provider - consolidate.",
+      "estimatedAnnualSavingsUSD": 2928
+    },
+    {
+      "vendorName": "Pingo D.O.O.",
+      "annualSpendUSD": 14508,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 4352
+    },
+    {
+      "vendorName": "Magazin Raunalni Sistemi D.O.O.",
+      "annualSpendUSD": 13870,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 4161
+    },
+    {
+      "vendorName": "Tp Prime D.O.O.",
+      "annualSpendUSD": 13785,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 4136
+    },
+    {
+      "vendorName": "Granttree Limited",
+      "annualSpendUSD": 13659,
+      "department": "Finance",
+      "description": "R&D tax credit advisor",
+      "recommendation": "Optimize",
+      "rationale": "Specialist R&D claim work - renegotiate success-fee terms.",
+      "estimatedAnnualSavingsUSD": 1366
+    },
+    {
+      "vendorName": "Cigna Sg",
+      "annualSpendUSD": 13249,
+      "department": "HR",
+      "description": "Health insurance carrier (Cigna)",
+      "recommendation": "Consolidate",
+      "rationale": "Duplicative health insurance - consolidate to lead carrier.",
+      "estimatedAnnualSavingsUSD": 2385
+    },
+    {
+      "vendorName": "Collards Chartered Accountants",
+      "annualSpendUSD": 12879,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 2576
+    },
+    {
+      "vendorName": "Bupa Australia",
+      "annualSpendUSD": 12463,
+      "department": "HR",
+      "description": "Health insurance carrier (Bupa)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlapping medical coverage with Aetna/Cigna - consolidate to 1-2 carriers.",
+      "estimatedAnnualSavingsUSD": 2243
+    },
+    {
+      "vendorName": "4I Management Consulting Private Limited",
+      "annualSpendUSD": 12117,
+      "department": "Finance",
+      "description": "India tax & corporate advisory",
+      "recommendation": "Consolidate",
+      "rationale": "India advisory - consolidate with global tax provider.",
+      "estimatedAnnualSavingsUSD": 2423
+    },
+    {
+      "vendorName": "Grad Zagreb, Gradski Ured Za Prostorno Ureä‘Enje,..",
+      "annualSpendUSD": 11637,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 3491
+    },
+    {
+      "vendorName": "Bijeli Pijesak Obrt Za Poslovno Savjetovanje",
+      "annualSpendUSD": 11605,
+      "department": "Operations",
+      "description": "Croatia long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Validate active engagement.",
+      "estimatedAnnualSavingsUSD": 3482
+    },
+    {
+      "vendorName": "Ramiro D.O.O.",
+      "annualSpendUSD": 11516,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 3455
+    },
+    {
+      "vendorName": "Visalogic Limited",
+      "annualSpendUSD": 11241,
+      "department": "HR",
+      "description": "Immigration / visa services",
+      "recommendation": "Optimize",
+      "rationale": "Per-case spend; renegotiate fee schedule.",
+      "estimatedAnnualSavingsUSD": 1124
+    },
+    {
+      "vendorName": "Poles Ltd - Hanbury Manor",
+      "annualSpendUSD": 10488,
+      "department": "Real Estate",
+      "description": "Hotel/event venue",
+      "recommendation": "Optimize",
+      "rationale": "Likely off-site / event venue. Restrict via T&E policy.",
+      "estimatedAnnualSavingsUSD": 4195
+    },
+    {
+      "vendorName": "Shoff Darby Companies",
+      "annualSpendUSD": 10100,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 3030
+    },
+    {
+      "vendorName": "Emerge Development Consultancy Ltd",
+      "annualSpendUSD": 10046,
+      "department": "HR",
+      "description": "L&D / wellness training",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate L&D vendors; central budget cap.",
+      "estimatedAnnualSavingsUSD": 3014
+    },
+    {
+      "vendorName": "Performancepro",
+      "annualSpendUSD": 10018,
+      "department": "HR",
+      "description": "Performance management software",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Peakon / HRIS modules.",
+      "estimatedAnnualSavingsUSD": 5009
+    },
+    {
+      "vendorName": "Microsoft Ireland Operations Limited",
+      "annualSpendUSD": 9822,
+      "department": "IT",
+      "description": "Microsoft 365 / Azure",
+      "recommendation": "Optimize",
+      "rationale": "Audit licenses (E3 vs E5), de-provision inactive accounts.",
+      "estimatedAnnualSavingsUSD": 1964
+    },
+    {
+      "vendorName": "Catering Muring",
+      "annualSpendUSD": 9603,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 2881
+    },
+    {
+      "vendorName": "Omonia D.O.O.",
+      "annualSpendUSD": 9559,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 2868
+    },
+    {
+      "vendorName": "Outreach Corporation",
+      "annualSpendUSD": 9206,
+      "department": "Sales",
+      "description": "Sales engagement platform",
+      "recommendation": "Optimize",
+      "rationale": "Audit licensed reps; rightsize to active users.",
+      "estimatedAnnualSavingsUSD": 1381
+    },
+    {
+      "vendorName": "Cbre Limited",
+      "annualSpendUSD": 8395,
+      "department": "Real Estate",
+      "description": "Property / facilities management broker",
+      "recommendation": "Consolidate",
+      "rationale": "Designate single global FM partner.",
+      "estimatedAnnualSavingsUSD": 1259
+    },
+    {
+      "vendorName": "Studentski Centar - Split",
+      "annualSpendUSD": 8269,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 2481
+    },
+    {
+      "vendorName": "The Guardian",
+      "annualSpendUSD": 8070,
+      "department": "Marketing",
+      "description": "Media subscription / advertising",
+      "recommendation": "Optimize",
+      "rationale": "Validate readership / ad value.",
+      "estimatedAnnualSavingsUSD": 2421
+    },
+    {
+      "vendorName": "Intertrust Singapore Corporate Services Pte Ltd - Csc",
+      "annualSpendUSD": 7360,
+      "department": "Finance",
+      "description": "Corporate secretarial / entity management",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple corp-sec providers across jurisdictions. Consolidate to global provider (e.g., TMF/Vistra).",
+      "estimatedAnnualSavingsUSD": 1472
+    },
+    {
+      "vendorName": "Goto Technologies Uk Limited",
+      "annualSpendUSD": 7316,
+      "department": "IT",
+      "description": "Remote support / meetings (GoTo)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Zoom/Teams. Eliminate where possible.",
+      "estimatedAnnualSavingsUSD": 3658
+    },
+    {
+      "vendorName": "Hrsolution International Ag",
+      "annualSpendUSD": 6987,
+      "department": "HR",
+      "description": "EOR / global payroll provider",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple HR Solution entities (GmbH, AG). Consolidate to single EOR (or Deel/Remote).",
+      "estimatedAnnualSavingsUSD": 1397
+    },
+    {
+      "vendorName": "Trello",
+      "annualSpendUSD": 6674,
+      "department": "Engineering",
+      "description": "Project mgmt (Atlassian)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Jira/Smartsheet/Aha. Consolidate to single PM tool.",
+      "estimatedAnnualSavingsUSD": 3337
+    },
+    {
+      "vendorName": "Obrt Sjaj Sunca",
+      "annualSpendUSD": 6596,
+      "department": "Operations",
+      "description": "Croatia long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Validate active engagement.",
+      "estimatedAnnualSavingsUSD": 1979
+    },
+    {
+      "vendorName": "Telefã³Nica Compras Electrã³Nicas S.L.",
+      "annualSpendUSD": 6157,
+      "department": "IT",
+      "description": "Global telecom (Telefonica)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple telco vendors (Telefonica/BT/T-Mobile/Vodafone/Starhub/Telemach). Consolidate to 1-2 global carriers.",
+      "estimatedAnnualSavingsUSD": 1231
+    },
+    {
+      "vendorName": "Allianz Australia Workers' Compensation (Victoria) Limited",
+      "annualSpendUSD": 6099,
+      "department": "HR",
+      "description": "Workers comp / general insurance (Allianz)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Allianz policies (workers comp, life). Consolidate broker placement.",
+      "estimatedAnnualSavingsUSD": 915
+    },
+    {
+      "vendorName": "Icici Lombard Gic Ltd",
+      "annualSpendUSD": 5972,
+      "department": "HR",
+      "description": "India health/life insurance carrier",
+      "recommendation": "Consolidate",
+      "rationale": "India insurance overlap - consolidate to single India carrier.",
+      "estimatedAnnualSavingsUSD": 896
+    },
+    {
+      "vendorName": "Mosaic Concept D.O.O.",
+      "annualSpendUSD": 5731,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 1719
+    },
+    {
+      "vendorName": "Limes Plus D.O.O.",
+      "annualSpendUSD": 5624,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 1687
+    },
+    {
+      "vendorName": "Mercer Limited",
+      "annualSpendUSD": 5444,
+      "department": "HR",
+      "description": "Life insurance / benefits consulting",
+      "recommendation": "Consolidate",
+      "rationale": "Bundle benefits brokerage with primary HR advisor.",
+      "estimatedAnnualSavingsUSD": 817
+    },
+    {
+      "vendorName": "Acclime Corporate Services",
+      "annualSpendUSD": 5413,
+      "department": "Finance",
+      "description": "Corporate secretarial / entity management",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple corp-sec providers across jurisdictions. Consolidate to global provider (e.g., TMF/Vistra).",
+      "estimatedAnnualSavingsUSD": 1083
+    },
+    {
+      "vendorName": "Green Commute Initiative",
+      "annualSpendUSD": 5402,
+      "department": "HR",
+      "description": "UK cycle-to-work scheme",
+      "recommendation": "Optimize",
+      "rationale": "Statutory benefit; ensure correct salary-sacrifice handling.",
+      "estimatedAnnualSavingsUSD": 270
+    },
+    {
+      "vendorName": "Tattu Manchester Limited",
+      "annualSpendUSD": 5366,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 1610
+    },
+    {
+      "vendorName": "Athlete Service Ltd",
+      "annualSpendUSD": 5285,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 1586
+    },
+    {
+      "vendorName": "Amazon Web Services Inc.",
+      "annualSpendUSD": 5153,
+      "department": "IT",
+      "description": "Public cloud infrastructure (AWS)",
+      "recommendation": "Optimize",
+      "rationale": "Multiple AWS billing entities (LLC + Inc). Consolidate accounts under Organizations, purchase Savings Plans/RIs, FinOps review.",
+      "estimatedAnnualSavingsUSD": 1288
+    },
+    {
+      "vendorName": "Telemach Hrvatska D.O.O.",
+      "annualSpendUSD": 5134,
+      "department": "IT",
+      "description": "Mobile / fixed telecom carrier",
+      "recommendation": "Consolidate",
+      "rationale": "Multi-carrier overlap.",
+      "estimatedAnnualSavingsUSD": 1027
+    },
+    {
+      "vendorName": "Acclime Usa, Inc",
+      "annualSpendUSD": 4995,
+      "department": "Finance",
+      "description": "Corporate secretarial / entity management",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple corp-sec providers across jurisdictions. Consolidate to global provider (e.g., TMF/Vistra).",
+      "estimatedAnnualSavingsUSD": 999
+    },
+    {
+      "vendorName": "Centar Za Sigurnost D.O.O.",
+      "annualSpendUSD": 4991,
+      "department": "Real Estate",
+      "description": "Office security services",
+      "recommendation": "Optimize",
+      "rationale": "Bundle into FM contract.",
+      "estimatedAnnualSavingsUSD": 749
+    },
+    {
+      "vendorName": "Profi Bar D.O.O.",
+      "annualSpendUSD": 4917,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 1475
+    },
+    {
+      "vendorName": "Pricewaterhousecoopers Llp",
+      "annualSpendUSD": 4879,
+      "department": "Finance",
+      "description": "Big 4 audit/tax/advisory firm",
+      "recommendation": "Consolidate",
+      "rationale": "Duplicative with BDO/RSM/Grant Thornton. Select single statutory audit partner.",
+      "estimatedAnnualSavingsUSD": 976
+    },
+    {
+      "vendorName": "Pinnacle Partnership Ca",
+      "annualSpendUSD": 4836,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 967
+    },
+    {
+      "vendorName": "The Virtual Legal Counsel Ltd",
+      "annualSpendUSD": 4800,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 960
+    },
+    {
+      "vendorName": "Australian Payroll Professionals Pty Ltd",
+      "annualSpendUSD": 4399,
+      "department": "HR",
+      "description": "AU payroll outsourcing",
+      "recommendation": "Consolidate",
+      "rationale": "Fold under global payroll provider.",
+      "estimatedAnnualSavingsUSD": 880
+    },
+    {
+      "vendorName": "Inter Continental Chennai Mahabalipuram Resort",
+      "annualSpendUSD": 4393,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 1318
+    },
+    {
+      "vendorName": "Jetbrains S.R.O.",
+      "annualSpendUSD": 4083,
+      "department": "Engineering",
+      "description": "Developer IDE licenses",
+      "recommendation": "Optimize",
+      "rationale": "Reclaim unused dev licenses; standardize on All Products Pack with volume discount.",
+      "estimatedAnnualSavingsUSD": 612
+    },
+    {
+      "vendorName": "Crowe Horwath Revizija D.O.O.",
+      "annualSpendUSD": 4062,
+      "department": "Finance",
+      "description": "Audit firm (Croatia entity)",
+      "recommendation": "Consolidate",
+      "rationale": "Local statutory audit; fold under group audit RFP.",
+      "estimatedAnnualSavingsUSD": 609
+    },
+    {
+      "vendorName": "Puducherry Backwater Resort Private Limited",
+      "annualSpendUSD": 4056,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 1217
+    },
+    {
+      "vendorName": "Orionw Llc",
+      "annualSpendUSD": 4025,
+      "department": "Finance",
+      "description": "Corporate secretarial / entity management",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple corp-sec providers across jurisdictions. Consolidate to global provider (e.g., TMF/Vistra).",
+      "estimatedAnnualSavingsUSD": 805
+    },
+    {
+      "vendorName": "Adobe Systems Software",
+      "annualSpendUSD": 3929,
+      "department": "IT",
+      "description": "Creative Cloud / document suite",
+      "recommendation": "Optimize",
+      "rationale": "Reclaim inactive Creative Cloud seats; convert occasional users to shared device licenses.",
+      "estimatedAnnualSavingsUSD": 786
+    },
+    {
+      "vendorName": "Common Desk, Llc",
+      "annualSpendUSD": 3842,
+      "department": "Real Estate",
+      "description": "Coworking / managed office",
+      "recommendation": "Consolidate",
+      "rationale": "Flex office overlap. Consolidate into FM partner agreement.",
+      "estimatedAnnualSavingsUSD": 1153
+    },
+    {
+      "vendorName": "Hep Elektra D.O.O.",
+      "annualSpendUSD": 3735,
+      "department": "Real Estate",
+      "description": "Croatia electricity utility",
+      "recommendation": "Optimize",
+      "rationale": "Statutory utility - optimize tariff.",
+      "estimatedAnnualSavingsUSD": 187
+    },
+    {
+      "vendorName": "Zivi Napitak D.O.O.",
+      "annualSpendUSD": 3700,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 1110
+    },
+    {
+      "vendorName": "Gym4You D.O.O.",
+      "annualSpendUSD": 3692,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 1108
+    },
+    {
+      "vendorName": "Aha! Labs Inc",
+      "annualSpendUSD": 3689,
+      "department": "Engineering",
+      "description": "Product roadmapping (Aha!)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Jira/Productboard.",
+      "estimatedAnnualSavingsUSD": 1107
+    },
+    {
+      "vendorName": "Apple Retail Uk Ltd",
+      "annualSpendUSD": 3548,
+      "department": "IT",
+      "description": "Hardware (Apple - laptops/devices)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Apple billing entities (UK/AU/AMER/Distribution). Consolidate procurement under global Apple Business Manager.",
+      "estimatedAnnualSavingsUSD": 355
+    },
+    {
+      "vendorName": "Kryterion, Inc.",
+      "annualSpendUSD": 3541,
+      "department": "HR",
+      "description": "Online proctoring / certification",
+      "recommendation": "Optimize",
+      "rationale": "Niche cert testing; validate need.",
+      "estimatedAnnualSavingsUSD": 1062
+    },
+    {
+      "vendorName": "Npm Inc",
+      "annualSpendUSD": 3535,
+      "department": "Engineering",
+      "description": "NPM private registry",
+      "recommendation": "Optimize",
+      "rationale": "Validate team size vs license count.",
+      "estimatedAnnualSavingsUSD": 354
+    },
+    {
+      "vendorName": "Pinsent Masons Mpillay Llp",
+      "annualSpendUSD": 4078,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 816
+    },
+    {
+      "vendorName": "Calm Achiever(A Unit Of Mohsin Ali Vakil)",
+      "annualSpendUSD": 4071,
+      "department": "HR",
+      "description": "L&D / wellness training",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate L&D vendors; central budget cap.",
+      "estimatedAnnualSavingsUSD": 1221
+    },
+    {
+      "vendorName": "Pluxee India Private Limited",
+      "annualSpendUSD": 3994,
+      "department": "HR",
+      "description": "Employee meal vouchers / benefits (India/EU)",
+      "recommendation": "Optimize",
+      "rationale": "Validate benefit utilization vs tax efficiency.",
+      "estimatedAnnualSavingsUSD": 399
+    },
+    {
+      "vendorName": "Oâ€™Donnell Salzano Lawyers",
+      "annualSpendUSD": 3955,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 791
+    },
+    {
+      "vendorName": "Papertrail Inc",
+      "annualSpendUSD": 3900,
+      "department": "Engineering",
+      "description": "Log management",
+      "recommendation": "Consolidate",
+      "rationale": "Likely overlaps with cloud-native logging.",
+      "estimatedAnnualSavingsUSD": 1560
+    },
+    {
+      "vendorName": "Sniper Systems And Solutions Private Limited",
+      "annualSpendUSD": 3899,
+      "department": "IT",
+      "description": "India IT systems integrator",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple India IT vendors; consolidate.",
+      "estimatedAnnualSavingsUSD": 780
+    },
+    {
+      "vendorName": "Trocadero (London) Hotel Ltd",
+      "annualSpendUSD": 3868,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 1160
+    },
+    {
+      "vendorName": "Semrush Inc",
+      "annualSpendUSD": 3730,
+      "department": "Marketing",
+      "description": "SEO/competitive intel",
+      "recommendation": "Optimize",
+      "rationale": "Reclaim inactive seats.",
+      "estimatedAnnualSavingsUSD": 746
+    },
+    {
+      "vendorName": "Golubica Parking D.O.O.",
+      "annualSpendUSD": 3726,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 1118
+    },
+    {
+      "vendorName": "Vodafone (Australian)",
+      "annualSpendUSD": 3672,
+      "department": "IT",
+      "description": "Mobile / fixed telecom carrier",
+      "recommendation": "Consolidate",
+      "rationale": "Multi-carrier overlap.",
+      "estimatedAnnualSavingsUSD": 734
+    },
+    {
+      "vendorName": "Ikea Hrvatska D.O.O.",
+      "annualSpendUSD": 3610,
+      "department": "Real Estate",
+      "description": "Office furniture (IKEA)",
+      "recommendation": "Optimize",
+      "rationale": "One-off; ensure capex policy.",
+      "estimatedAnnualSavingsUSD": 361
+    },
+    {
+      "vendorName": "Orcola D.O.O.",
+      "annualSpendUSD": 3545,
+      "department": "Engineering",
+      "description": "Contract dev / outsourced engineering",
+      "recommendation": "Optimize",
+      "rationale": "Validate active SoWs; consolidate vendors.",
+      "estimatedAnnualSavingsUSD": 709
+    },
+    {
+      "vendorName": "Info Edge India Limited",
+      "annualSpendUSD": 3536,
+      "department": "HR",
+      "description": "India job board (Naukri)",
+      "recommendation": "Optimize",
+      "rationale": "Right-size posting tier; consolidate with LinkedIn.",
+      "estimatedAnnualSavingsUSD": 707
+    },
+    {
+      "vendorName": "Grad Split",
+      "annualSpendUSD": 3483,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 1045
+    },
+    {
+      "vendorName": "T-Mobile",
+      "annualSpendUSD": 3357,
+      "department": "IT",
+      "description": "Mobile / fixed telecom carrier",
+      "recommendation": "Consolidate",
+      "rationale": "Multi-carrier overlap.",
+      "estimatedAnnualSavingsUSD": 671
+    },
+    {
+      "vendorName": "Akton D.O.O.",
+      "annualSpendUSD": 3254,
+      "department": "Engineering",
+      "description": "Contract dev / outsourced engineering",
+      "recommendation": "Optimize",
+      "rationale": "Validate active SoWs; consolidate vendors.",
+      "estimatedAnnualSavingsUSD": 651
+    },
+    {
+      "vendorName": "Bureau Veritas Croatia D.O.O.",
+      "annualSpendUSD": 3200,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 960
+    },
+    {
+      "vendorName": "Cici Prudential Life Insurance Co. Ltd.",
+      "annualSpendUSD": 3195,
+      "department": "HR",
+      "description": "India health/life insurance carrier",
+      "recommendation": "Consolidate",
+      "rationale": "India insurance overlap - consolidate to single India carrier.",
+      "estimatedAnnualSavingsUSD": 479
+    },
+    {
+      "vendorName": "Ncc Services Limited",
+      "annualSpendUSD": 3036,
+      "department": "IT",
+      "description": "Cyber/security services",
+      "recommendation": "Optimize",
+      "rationale": "Renegotiate scope.",
+      "estimatedAnnualSavingsUSD": 304
+    },
+    {
+      "vendorName": "Smartsheet Inc.",
+      "annualSpendUSD": 2995,
+      "department": "Operations",
+      "description": "Spreadsheet/PM SaaS",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Jira/Trello/Aha.",
+      "estimatedAnnualSavingsUSD": 1498
+    },
+    {
+      "vendorName": "Good Game Global D.O.O.",
+      "annualSpendUSD": 2954,
+      "department": "Engineering",
+      "description": "Contract dev / outsourced engineering",
+      "recommendation": "Optimize",
+      "rationale": "Validate active SoWs; consolidate vendors.",
+      "estimatedAnnualSavingsUSD": 591
+    },
+    {
+      "vendorName": "Garaå¾A Firule D.O.O.",
+      "annualSpendUSD": 2930,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 879
+    },
+    {
+      "vendorName": "Crossland",
+      "annualSpendUSD": 2924,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 585
+    },
+    {
+      "vendorName": "It London",
+      "annualSpendUSD": 2838,
+      "department": "IT",
+      "description": "IT services (London)",
+      "recommendation": "Consolidate",
+      "rationale": "Small IT MSP; fold into global IT support.",
+      "estimatedAnnualSavingsUSD": 851
+    },
+    {
+      "vendorName": "Terrapinn Holdings Ltd",
+      "annualSpendUSD": 2838,
+      "department": "Marketing",
+      "description": "Industry conference / events",
+      "recommendation": "Optimize",
+      "rationale": "Cap event spend per FY.",
+      "estimatedAnnualSavingsUSD": 851
+    },
+    {
+      "vendorName": "Elemental Life Solutions Llp",
+      "annualSpendUSD": 2807,
+      "department": "HR",
+      "description": "L&D / wellness training",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate L&D vendors; central budget cap.",
+      "estimatedAnnualSavingsUSD": 842
+    },
+    {
+      "vendorName": "United Flow Ltd (The Goodness Project)",
+      "annualSpendUSD": 2744,
+      "department": "HR",
+      "description": "L&D / wellness training",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate L&D vendors; central budget cap.",
+      "estimatedAnnualSavingsUSD": 823
+    },
+    {
+      "vendorName": "Mcburneys Charted Accountants",
+      "annualSpendUSD": 2711,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 542
+    },
+    {
+      "vendorName": "Cleverland Winery Resort",
+      "annualSpendUSD": 2663,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 799
+    },
+    {
+      "vendorName": "Ag Grid Ltd",
+      "annualSpendUSD": 2653,
+      "department": "Engineering",
+      "description": "Data grid component license",
+      "recommendation": "Optimize",
+      "rationale": "Validate active developer count.",
+      "estimatedAnnualSavingsUSD": 265
+    },
+    {
+      "vendorName": "Lusha",
+      "annualSpendUSD": 2606,
+      "department": "Sales",
+      "description": "B2B contact intelligence",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with Cognism/LinkedIn Sales Nav.",
+      "estimatedAnnualSavingsUSD": 1303
+    },
+    {
+      "vendorName": "My Foodiverse Llp",
+      "annualSpendUSD": 2489,
+      "department": "HR",
+      "description": "L&D / wellness training",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate L&D vendors; central budget cap.",
+      "estimatedAnnualSavingsUSD": 747
+    },
+    {
+      "vendorName": "4Imprint Direct Ltd",
+      "annualSpendUSD": 2436,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 731
+    },
+    {
+      "vendorName": "City Pantry Ltd",
+      "annualSpendUSD": 2419,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 726
+    },
+    {
+      "vendorName": "Stipe Piric",
+      "annualSpendUSD": 2302,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 460
+    },
+    {
+      "vendorName": "Office Move London",
+      "annualSpendUSD": 2293,
+      "department": "Real Estate",
+      "description": "Office relocation services",
+      "recommendation": "Optimize",
+      "rationale": "One-off project cost; ensure not recurring.",
+      "estimatedAnnualSavingsUSD": 229
+    },
+    {
+      "vendorName": "Pink Ribbon Shop",
+      "annualSpendUSD": 2251,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 675
+    },
+    {
+      "vendorName": "Starhub Ltd (Supplier)",
+      "annualSpendUSD": 2205,
+      "department": "IT",
+      "description": "Mobile / fixed telecom carrier",
+      "recommendation": "Consolidate",
+      "rationale": "Multi-carrier overlap.",
+      "estimatedAnnualSavingsUSD": 441
+    },
+    {
+      "vendorName": "N S Shastri And Co",
+      "annualSpendUSD": 2194,
+      "department": "Finance",
+      "description": "India local accountancy",
+      "recommendation": "Consolidate",
+      "rationale": "Fold into global finance.",
+      "estimatedAnnualSavingsUSD": 439
+    },
+    {
+      "vendorName": "John Smith",
+      "annualSpendUSD": 2163,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 433
+    },
+    {
+      "vendorName": "Fabiola Thistlewhaite",
+      "annualSpendUSD": 2154,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 431
+    },
+    {
+      "vendorName": "Hp Inc Uk Limited",
+      "annualSpendUSD": 2136,
+      "department": "IT",
+      "description": "Hardware (HP)",
+      "recommendation": "Consolidate",
+      "rationale": "Standardize on single hardware OEM (HP or Apple) to capture volume discount.",
+      "estimatedAnnualSavingsUSD": 214
+    },
+    {
+      "vendorName": "Cision Pr Newswire",
+      "annualSpendUSD": 2110,
+      "department": "Marketing",
+      "description": "PR distribution / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Right-size release volume.",
+      "estimatedAnnualSavingsUSD": 422
+    },
+    {
+      "vendorName": "George Anchor",
+      "annualSpendUSD": 2107,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 421
+    },
+    {
+      "vendorName": "Yoxel, Inc",
+      "annualSpendUSD": 2044,
+      "department": "IT",
+      "description": "Niche SaaS - forms / billing",
+      "recommendation": "Terminate",
+      "rationale": "Low-value SaaS - cancel if not actively used.",
+      "estimatedAnnualSavingsUSD": 1635
+    },
+    {
+      "vendorName": "Grt Hotels And Resorts P Ltd",
+      "annualSpendUSD": 2032,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 610
+    },
+    {
+      "vendorName": "Apple Pty Ltd",
+      "annualSpendUSD": 2031,
+      "department": "IT",
+      "description": "Hardware (Apple - laptops/devices)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Apple billing entities (UK/AU/AMER/Distribution). Consolidate procurement under global Apple Business Manager.",
+      "estimatedAnnualSavingsUSD": 203
+    },
+    {
+      "vendorName": "Slack Technologies Limited",
+      "annualSpendUSD": 1989,
+      "department": "IT",
+      "description": "Team messaging (Slack)",
+      "recommendation": "Optimize",
+      "rationale": "Audit guest accounts; rightsize tier.",
+      "estimatedAnnualSavingsUSD": 298
+    },
+    {
+      "vendorName": "G S Notary Public Limited",
+      "annualSpendUSD": 1935,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 387
+    },
+    {
+      "vendorName": "Apple Distribution International Ltd",
+      "annualSpendUSD": 1913,
+      "department": "IT",
+      "description": "Hardware (Apple - laptops/devices)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Apple billing entities (UK/AU/AMER/Distribution). Consolidate procurement under global Apple Business Manager.",
+      "estimatedAnnualSavingsUSD": 191
+    },
+    {
+      "vendorName": "Porezno Savjetniå¡Tvo Tuk D.O.O.",
+      "annualSpendUSD": 1813,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 544
+    },
+    {
+      "vendorName": "Susan Lee",
+      "annualSpendUSD": 1762,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 352
+    },
+    {
+      "vendorName": "Ansar Madovic",
+      "annualSpendUSD": 1732,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 346
+    },
+    {
+      "vendorName": "Radius Group, Inc",
+      "annualSpendUSD": 1723,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 517
+    },
+    {
+      "vendorName": "Aquila Remete D.O.O.",
+      "annualSpendUSD": 1706,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 512
+    },
+    {
+      "vendorName": "Clime India Private Limited",
+      "annualSpendUSD": 1678,
+      "department": "HR",
+      "description": "India health/life insurance carrier",
+      "recommendation": "Consolidate",
+      "rationale": "India insurance overlap - consolidate to single India carrier.",
+      "estimatedAnnualSavingsUSD": 252
+    },
+    {
+      "vendorName": "Golden Mean, Inc",
+      "annualSpendUSD": 1659,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 498
+    },
+    {
+      "vendorName": "Paint & Fun Vl. Martina Milkova Nikolova",
+      "annualSpendUSD": 1654,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 496
+    },
+    {
+      "vendorName": "Carrington Communications",
+      "annualSpendUSD": 1654,
+      "department": "Marketing",
+      "description": "Marketing / creative / PR agency",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - consolidate to lead agency-of-record.",
+      "estimatedAnnualSavingsUSD": 496
+    },
+    {
+      "vendorName": "Crayond Digital Private Limited",
+      "annualSpendUSD": 1646,
+      "department": "Engineering",
+      "description": "Contract dev / outsourced engineering",
+      "recommendation": "Optimize",
+      "rationale": "Validate active SoWs; consolidate vendors.",
+      "estimatedAnnualSavingsUSD": 329
+    },
+    {
+      "vendorName": "Studentski Centar Karlovac",
+      "annualSpendUSD": 1549,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 465
+    },
+    {
+      "vendorName": "Lajnap Comedy Booking D.O.O.",
+      "annualSpendUSD": 1536,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 461
+    },
+    {
+      "vendorName": "British Telecommunications",
+      "annualSpendUSD": 1493,
+      "department": "IT",
+      "description": "UK telecom (BT)",
+      "recommendation": "Consolidate",
+      "rationale": "Overlap with other carriers - consolidate.",
+      "estimatedAnnualSavingsUSD": 299
+    },
+    {
+      "vendorName": "Etm Concessions Ltd",
+      "annualSpendUSD": 1419,
+      "department": "G&A",
+      "description": "UK event/hospitality",
+      "recommendation": "Optimize",
+      "rationale": "Discretionary spend.",
+      "estimatedAnnualSavingsUSD": 426
+    },
+    {
+      "vendorName": "Radisson Grt - Unit Of Hotels & Resorts Pvt Ltd",
+      "annualSpendUSD": 1406,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 422
+    },
+    {
+      "vendorName": "Ariba Inc",
+      "annualSpendUSD": 1363,
+      "department": "Finance",
+      "description": "Procurement platform (SAP Ariba)",
+      "recommendation": "Optimize",
+      "rationale": "Confirm value vs spend - low-spend instance.",
+      "estimatedAnnualSavingsUSD": 409
+    },
+    {
+      "vendorName": "Chamiers Recreation Club",
+      "annualSpendUSD": 1338,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 401
+    },
+    {
+      "vendorName": "Quadrant Law Llc",
+      "annualSpendUSD": 1327,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 265
+    },
+    {
+      "vendorName": "Docusign",
+      "annualSpendUSD": 1308,
+      "department": "G&A",
+      "description": "E-signature (DocuSign)",
+      "recommendation": "Optimize",
+      "rationale": "Reclaim inactive senders.",
+      "estimatedAnnualSavingsUSD": 262
+    },
+    {
+      "vendorName": "Inside Edge Novated Leasing",
+      "annualSpendUSD": 1287,
+      "department": "HR",
+      "description": "AU novated lease admin",
+      "recommendation": "Optimize",
+      "rationale": "Benefit admin - low value, audit fee.",
+      "estimatedAnnualSavingsUSD": 129
+    },
+    {
+      "vendorName": "Rhea D.O.O.",
+      "annualSpendUSD": 1253,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 376
+    },
+    {
+      "vendorName": "P S Recreation Club",
+      "annualSpendUSD": 1219,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 366
+    },
+    {
+      "vendorName": "Fastspring",
+      "annualSpendUSD": 1179,
+      "department": "IT",
+      "description": "Niche SaaS - forms / billing",
+      "recommendation": "Terminate",
+      "rationale": "Low-value SaaS - cancel if not actively used.",
+      "estimatedAnnualSavingsUSD": 943
+    },
+    {
+      "vendorName": "Dsv Solutions A/S",
+      "annualSpendUSD": 1162,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 232
+    },
+    {
+      "vendorName": "Curzon Green Solicitors",
+      "annualSpendUSD": 1158,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 232
+    },
+    {
+      "vendorName": "Icare Nsw",
+      "annualSpendUSD": 1150,
+      "department": "HR",
+      "description": "AU workers compensation / wellness",
+      "recommendation": "Optimize",
+      "rationale": "Statutory workers comp; minimize via safety program; bundle wellness.",
+      "estimatedAnnualSavingsUSD": 115
+    },
+    {
+      "vendorName": "Thomas Mansfield Solicitors Limited",
+      "annualSpendUSD": 1135,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 227
+    },
+    {
+      "vendorName": "Amazon.Co.Uk",
+      "annualSpendUSD": 1107,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 332
+    },
+    {
+      "vendorName": "Backoffice Associates",
+      "annualSpendUSD": 1080,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 216
+    },
+    {
+      "vendorName": "Oladi D.O.O.",
+      "annualSpendUSD": 1064,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 319
+    },
+    {
+      "vendorName": "Integrated Personnel Services",
+      "annualSpendUSD": 1054,
+      "department": "HR",
+      "description": "Recruitment agency / contractor placement",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - reduce to preferred panel (2-3) with fee caps.",
+      "estimatedAnnualSavingsUSD": 264
+    },
+    {
+      "vendorName": "Mãœller Trgovina Zagreb D.O.O.",
+      "annualSpendUSD": 1051,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 315
+    },
+    {
+      "vendorName": "Lunch Nutrition D.O.O.",
+      "annualSpendUSD": 1012,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 304
+    },
+    {
+      "vendorName": "Winmaxi Tours & Travels",
+      "annualSpendUSD": 1001,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 200
+    },
+    {
+      "vendorName": "Digitalna Produkcija J.D.O.O.",
+      "annualSpendUSD": 993,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 298
+    },
+    {
+      "vendorName": "Computershare-Caboodle Technology Limited",
+      "annualSpendUSD": 981,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 196
+    },
+    {
+      "vendorName": "Allianz Wa",
+      "annualSpendUSD": 971,
+      "department": "HR",
+      "description": "Workers comp / general insurance (Allianz)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Allianz policies (workers comp, life). Consolidate broker placement.",
+      "estimatedAnnualSavingsUSD": 146
+    },
+    {
+      "vendorName": "Trending Technology Services Gmbh",
+      "annualSpendUSD": 961,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 288
+    },
+    {
+      "vendorName": "Godaddy.Com, Llc",
+      "annualSpendUSD": 923,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 277
+    },
+    {
+      "vendorName": "Time Out Group",
+      "annualSpendUSD": 920,
+      "department": "Marketing",
+      "description": "Marketing / creative / PR agency",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - consolidate to lead agency-of-record.",
+      "estimatedAnnualSavingsUSD": 276
+    },
+    {
+      "vendorName": "Raiffeisenbank Austria D.D.",
+      "annualSpendUSD": 920,
+      "department": "Finance",
+      "description": "Banking fees (Raiffeisen)",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate banking relationships.",
+      "estimatedAnnualSavingsUSD": 184
+    },
+    {
+      "vendorName": "Galop-Prijevoz D.O.O.",
+      "annualSpendUSD": 908,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 182
+    },
+    {
+      "vendorName": "Lane Ip Limited",
+      "annualSpendUSD": 851,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 170
+    },
+    {
+      "vendorName": "Urbani Eventi D.O.O.",
+      "annualSpendUSD": 851,
+      "department": "Marketing",
+      "description": "Event production",
+      "recommendation": "Optimize",
+      "rationale": "Event spend - bundle to AOR.",
+      "estimatedAnnualSavingsUSD": 255
+    },
+    {
+      "vendorName": "Smashing Media Ag",
+      "annualSpendUSD": 850,
+      "department": "Marketing",
+      "description": "Marketing / creative / PR agency",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple agencies - consolidate to lead agency-of-record.",
+      "estimatedAnnualSavingsUSD": 255
+    },
+    {
+      "vendorName": "Epignosis Llc",
+      "annualSpendUSD": 833,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 250
+    },
+    {
+      "vendorName": "Croatia Airlines",
+      "annualSpendUSD": 832,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 166
+    },
+    {
+      "vendorName": "Bb Football Scouting J.D.O.O.",
+      "annualSpendUSD": 823,
+      "department": "Engineering",
+      "description": "Contract dev / outsourced engineering",
+      "recommendation": "Optimize",
+      "rationale": "Validate active SoWs; consolidate vendors.",
+      "estimatedAnnualSavingsUSD": 165
+    },
+    {
+      "vendorName": "Boe Croatia D.O.O.",
+      "annualSpendUSD": 814,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 244
+    },
+    {
+      "vendorName": "Potomac D.O.O.",
+      "annualSpendUSD": 806,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 242
+    },
+    {
+      "vendorName": "President Hotel And Tower Co., Ltd",
+      "annualSpendUSD": 803,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 241
+    },
+    {
+      "vendorName": "Friends Sports Club",
+      "annualSpendUSD": 797,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 239
+    },
+    {
+      "vendorName": "The Cycle Gap Adyar",
+      "annualSpendUSD": 765,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 230
+    },
+    {
+      "vendorName": "Apple - Amer",
+      "annualSpendUSD": 764,
+      "department": "IT",
+      "description": "Hardware (Apple - laptops/devices)",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple Apple billing entities (UK/AU/AMER/Distribution). Consolidate procurement under global Apple Business Manager.",
+      "estimatedAnnualSavingsUSD": 76
+    },
+    {
+      "vendorName": "Klg - Kalra Legal Group",
+      "annualSpendUSD": 681,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 136
+    },
+    {
+      "vendorName": "Kilgannon & Partners Llp",
+      "annualSpendUSD": 681,
+      "department": "Finance",
+      "description": "Accountancy / share registry / outsourced finance",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented finance vendors; consolidate to primary accountancy partner.",
+      "estimatedAnnualSavingsUSD": 136
+    },
+    {
+      "vendorName": "Uk Postbox Limited",
+      "annualSpendUSD": 670,
+      "department": "Operations",
+      "description": "Virtual mailroom",
+      "recommendation": "Optimize",
+      "rationale": "Validate need; consider digital mail.",
+      "estimatedAnnualSavingsUSD": 134
+    },
+    {
+      "vendorName": "Catering Iviä‡ D.O.O.",
+      "annualSpendUSD": 669,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 201
+    },
+    {
+      "vendorName": "Blink Events",
+      "annualSpendUSD": 664,
+      "department": "Marketing",
+      "description": "Event production",
+      "recommendation": "Optimize",
+      "rationale": "Event spend - bundle to AOR.",
+      "estimatedAnnualSavingsUSD": 199
+    },
+    {
+      "vendorName": "Grafo-Jan",
+      "annualSpendUSD": 662,
+      "department": "Operations",
+      "description": "Croatia long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Validate active engagement.",
+      "estimatedAnnualSavingsUSD": 199
+    },
+    {
+      "vendorName": "Mesa Verde",
+      "annualSpendUSD": 662,
+      "department": "Operations",
+      "description": "Croatia long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Validate active engagement.",
+      "estimatedAnnualSavingsUSD": 199
+    },
+    {
+      "vendorName": "Pixsy Inc",
+      "annualSpendUSD": 613,
+      "department": "G&A",
+      "description": "Image rights monitoring",
+      "recommendation": "Terminate",
+      "rationale": "Niche service - low ROI.",
+      "estimatedAnnualSavingsUSD": 490
+    },
+    {
+      "vendorName": "Dun & Bradstreet D.O.O.",
+      "annualSpendUSD": 610,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 183
+    },
+    {
+      "vendorName": "Induslaw",
+      "annualSpendUSD": 596,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 119
+    },
+    {
+      "vendorName": "Trans-Agram Obrt Za Dostavu",
+      "annualSpendUSD": 581,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 116
+    },
+    {
+      "vendorName": "Landu Law Solicitors",
+      "annualSpendUSD": 568,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 114
+    },
+    {
+      "vendorName": "Arena Center Zagreb D.O.O.",
+      "annualSpendUSD": 567,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 170
+    },
+    {
+      "vendorName": "Obrt Za Ugostiteljstvo Mirakul",
+      "annualSpendUSD": 565,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 170
+    },
+    {
+      "vendorName": "Oakberry Jr D.O.O.",
+      "annualSpendUSD": 535,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 161
+    },
+    {
+      "vendorName": "Tau On-Line D.O.O.",
+      "annualSpendUSD": 534,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 160
+    },
+    {
+      "vendorName": "Magic Mountain Saloon",
+      "annualSpendUSD": 524,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 157
+    },
+    {
+      "vendorName": "Hotel Zonar",
+      "annualSpendUSD": 523,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 157
+    },
+    {
+      "vendorName": "Roto Dinamic D.O.O.",
+      "annualSpendUSD": 512,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 154
+    },
+    {
+      "vendorName": "Tm Forum",
+      "annualSpendUSD": 510,
+      "department": "Marketing",
+      "description": "Industry association / events (TM Forum)",
+      "recommendation": "Optimize",
+      "rationale": "Duplicate memberships across entities. Consolidate to single corporate membership.",
+      "estimatedAnnualSavingsUSD": 255
+    },
+    {
+      "vendorName": "Marvie Hotel - Krupa D.O.O.",
+      "annualSpendUSD": 502,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 151
+    },
+    {
+      "vendorName": "Merchandise Ltd",
+      "annualSpendUSD": 490,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 147
+    },
+    {
+      "vendorName": "Yellow Submarine D.O.O.",
+      "annualSpendUSD": 486,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 146
+    },
+    {
+      "vendorName": "Streamlinereforms Inc",
+      "annualSpendUSD": 483,
+      "department": "IT",
+      "description": "Niche SaaS - forms / billing",
+      "recommendation": "Terminate",
+      "rationale": "Low-value SaaS - cancel if not actively used.",
+      "estimatedAnnualSavingsUSD": 386
+    },
+    {
+      "vendorName": "Make And Grow Ltd",
+      "annualSpendUSD": 483,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 145
+    },
+    {
+      "vendorName": "Obiteljski Hoteli D.O.O.",
+      "annualSpendUSD": 474,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 142
+    },
+    {
+      "vendorName": "Rudan D.O.O.",
+      "annualSpendUSD": 473,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 142
+    },
+    {
+      "vendorName": "Entrio Tehnologije D.O.O.",
+      "annualSpendUSD": 473,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 142
+    },
+    {
+      "vendorName": "Vivat Fina Vina D.O.O.",
+      "annualSpendUSD": 467,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 140
+    },
+    {
+      "vendorName": "Figma, Inc.",
+      "annualSpendUSD": 460,
+      "department": "Engineering",
+      "description": "Design / collaboration tool",
+      "recommendation": "Optimize",
+      "rationale": "Reclaim inactive seats; consolidate viewers.",
+      "estimatedAnnualSavingsUSD": 92
+    },
+    {
+      "vendorName": "E-Disti D.O.O.",
+      "annualSpendUSD": 458,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 137
+    },
+    {
+      "vendorName": "Greencell Express Private Limited",
+      "annualSpendUSD": 457,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 137
+    },
+    {
+      "vendorName": "Edwardian Pastoria Hotels Ltd (The Londoner)",
+      "annualSpendUSD": 433,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 130
+    },
+    {
+      "vendorName": "Tiganda J.D.O.O.",
+      "annualSpendUSD": 432,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 130
+    },
+    {
+      "vendorName": "Franklin, Gringer & Cohen, P.C.",
+      "annualSpendUSD": 427,
+      "department": "G&A",
+      "description": "External legal counsel (corporate/employment/IP)",
+      "recommendation": "Consolidate",
+      "rationale": "Highly fragmented legal panel across jurisdictions. Establish preferred-firm panel (2-3 firms) with capped rates.",
+      "estimatedAnnualSavingsUSD": 85
+    },
+    {
+      "vendorName": "Blitz - Cinestar D.O.O.",
+      "annualSpendUSD": 426,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 128
+    },
+    {
+      "vendorName": "Lancefield Bus Service",
+      "annualSpendUSD": 412,
+      "department": "Operations",
+      "description": "Transport",
+      "recommendation": "Optimize",
+      "rationale": "Event transport - cap.",
+      "estimatedAnnualSavingsUSD": 124
+    },
+    {
+      "vendorName": "Super Odrediå¡Te D.O.O.",
+      "annualSpendUSD": 378,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 113
+    },
+    {
+      "vendorName": "Pmi Global Operations Center",
+      "annualSpendUSD": 378,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 113
+    },
+    {
+      "vendorName": "Student Packers & Movers",
+      "annualSpendUSD": 371,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 74
+    },
+    {
+      "vendorName": "Del Posto D.O.O.",
+      "annualSpendUSD": 364,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 109
+    },
+    {
+      "vendorName": "Inicijativa Centar Za Edukaciju",
+      "annualSpendUSD": 358,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 107
+    },
+    {
+      "vendorName": "Niva Transport J.D.O.O.",
+      "annualSpendUSD": 358,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 72
+    },
+    {
+      "vendorName": "Doctor Anywhere Operations Pte Ltd",
+      "annualSpendUSD": 347,
+      "department": "HR",
+      "description": "Telehealth benefit (SG)",
+      "recommendation": "Optimize",
+      "rationale": "Validate utilization.",
+      "estimatedAnnualSavingsUSD": 69
+    },
+    {
+      "vendorName": "Spar Hrvatska D.O.O.",
+      "annualSpendUSD": 341,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 102
+    },
+    {
+      "vendorName": "Pepe'S Italian And Liquor",
+      "annualSpendUSD": 339,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 102
+    },
+    {
+      "vendorName": "Pluralsight, Llc",
+      "annualSpendUSD": 318,
+      "department": "HR",
+      "description": "Technical training (Pluralsight)",
+      "recommendation": "Optimize",
+      "rationale": "Reclaim inactive seats.",
+      "estimatedAnnualSavingsUSD": 64
+    },
+    {
+      "vendorName": "Maniax Melbourne Cbd",
+      "annualSpendUSD": 315,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 95
+    },
+    {
+      "vendorName": "Dnsimple",
+      "annualSpendUSD": 312,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 94
+    },
+    {
+      "vendorName": "Treci Posao D.O.O.",
+      "annualSpendUSD": 307,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 92
+    },
+    {
+      "vendorName": "Gaucho Restaurants",
+      "annualSpendUSD": 302,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 91
+    },
+    {
+      "vendorName": "Formswift",
+      "annualSpendUSD": 301,
+      "department": "IT",
+      "description": "Niche SaaS - forms / billing",
+      "recommendation": "Terminate",
+      "rationale": "Low-value SaaS - cancel if not actively used.",
+      "estimatedAnnualSavingsUSD": 241
+    },
+    {
+      "vendorName": "Safestore Ltd",
+      "annualSpendUSD": 287,
+      "department": "Real Estate",
+      "description": "Self-storage",
+      "recommendation": "Terminate",
+      "rationale": "Low-value storage; eliminate and dispose of contents.",
+      "estimatedAnnualSavingsUSD": 287
+    },
+    {
+      "vendorName": "Split Tech City",
+      "annualSpendUSD": 284,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 85
+    },
+    {
+      "vendorName": "National Securities Depository Limited(Nsdl)",
+      "annualSpendUSD": 281,
+      "department": "Finance",
+      "description": "India share depository / registrar services",
+      "recommendation": "Optimize",
+      "rationale": "Regulatory - low spend, optimize fee schedule.",
+      "estimatedAnnualSavingsUSD": 14
+    },
+    {
+      "vendorName": "Adamma Info Services Private Limited",
+      "annualSpendUSD": 273,
+      "department": "IT",
+      "description": "Local IT/data services",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail IT.",
+      "estimatedAnnualSavingsUSD": 68
+    },
+    {
+      "vendorName": "The Riding House Cafe",
+      "annualSpendUSD": 265,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 80
+    },
+    {
+      "vendorName": "Stillmark Zagreb D.O.O.",
+      "annualSpendUSD": 263,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 79
+    },
+    {
+      "vendorName": "Lastpass Ireland Limited",
+      "annualSpendUSD": 263,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 79
+    },
+    {
+      "vendorName": "Taste Of Health",
+      "annualSpendUSD": 259,
+      "department": "HR",
+      "description": "L&D / wellness training",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate L&D vendors; central budget cap.",
+      "estimatedAnnualSavingsUSD": 78
+    },
+    {
+      "vendorName": "Infodata",
+      "annualSpendUSD": 241,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 72
+    },
+    {
+      "vendorName": "Amazon (Aus)",
+      "annualSpendUSD": 233,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 70
+    },
+    {
+      "vendorName": "Regency Hampers Ltd",
+      "annualSpendUSD": 248,
+      "department": "HR",
+      "description": "Employee gifting",
+      "recommendation": "Optimize",
+      "rationale": "Cap gifting budget.",
+      "estimatedAnnualSavingsUSD": 74
+    },
+    {
+      "vendorName": "Bella Operation A/S",
+      "annualSpendUSD": 241,
+      "department": "Operations",
+      "description": "Operations service vendor",
+      "recommendation": "Optimize",
+      "rationale": "Validate scope.",
+      "estimatedAnnualSavingsUSD": 48
+    },
+    {
+      "vendorName": "The Plant Man",
+      "annualSpendUSD": 235,
+      "department": "Real Estate",
+      "description": "Office plants / florist",
+      "recommendation": "Optimize",
+      "rationale": "Nice-to-have; cap budget.",
+      "estimatedAnnualSavingsUSD": 71
+    },
+    {
+      "vendorName": "Media Promo Plus D.O.O.",
+      "annualSpendUSD": 226,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 68
+    },
+    {
+      "vendorName": "Expert-Ing D.O.O.",
+      "annualSpendUSD": 225,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 68
+    },
+    {
+      "vendorName": "Atlassian Pty Ltd",
+      "annualSpendUSD": 224,
+      "department": "Engineering",
+      "description": "Jira / Confluence",
+      "recommendation": "Optimize",
+      "rationale": "Right-size tier; remove inactive users.",
+      "estimatedAnnualSavingsUSD": 34
+    },
+    {
+      "vendorName": "Djs For U",
+      "annualSpendUSD": 220,
+      "department": "Marketing",
+      "description": "Event production",
+      "recommendation": "Optimize",
+      "rationale": "Event spend - bundle to AOR.",
+      "estimatedAnnualSavingsUSD": 66
+    },
+    {
+      "vendorName": "Freepik Company",
+      "annualSpendUSD": 203,
+      "department": "Marketing",
+      "description": "Creative stock / digital assets",
+      "recommendation": "Optimize",
+      "rationale": "Audit seat count.",
+      "estimatedAnnualSavingsUSD": 41
+    },
+    {
+      "vendorName": "Nastavni Zavod Za Javno Zdravstvo Dr. Andrija Å Tampar",
+      "annualSpendUSD": 199,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 60
+    },
+    {
+      "vendorName": "Rishi Events And Entainment",
+      "annualSpendUSD": 198,
+      "department": "Marketing",
+      "description": "Event production",
+      "recommendation": "Optimize",
+      "rationale": "Event spend - bundle to AOR.",
+      "estimatedAnnualSavingsUSD": 59
+    },
+    {
+      "vendorName": "Kosmaz Technologies Croatia",
+      "annualSpendUSD": 195,
+      "department": "IT",
+      "description": "India IT systems integrator",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple India IT vendors; consolidate.",
+      "estimatedAnnualSavingsUSD": 39
+    },
+    {
+      "vendorName": "Dhl",
+      "annualSpendUSD": 191,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 38
+    },
+    {
+      "vendorName": "Hotel Laguna D.D.",
+      "annualSpendUSD": 190,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 57
+    },
+    {
+      "vendorName": "Bigshare Services Private Limited",
+      "annualSpendUSD": 188,
+      "department": "Finance",
+      "description": "India share depository / registrar services",
+      "recommendation": "Optimize",
+      "rationale": "Regulatory - low spend, optimize fee schedule.",
+      "estimatedAnnualSavingsUSD": 9
+    },
+    {
+      "vendorName": "Zettanet",
+      "annualSpendUSD": 183,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 55
+    },
+    {
+      "vendorName": "Hahn Air",
+      "annualSpendUSD": 183,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 37
+    },
+    {
+      "vendorName": "Vitality Works",
+      "annualSpendUSD": 182,
+      "department": "HR",
+      "description": "AU workers compensation / wellness",
+      "recommendation": "Optimize",
+      "rationale": "Statutory workers comp; minimize via safety program; bundle wellness.",
+      "estimatedAnnualSavingsUSD": 18
+    },
+    {
+      "vendorName": "Avoxi Inc",
+      "annualSpendUSD": 178,
+      "department": "IT",
+      "description": "VoIP / managed telecom",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple voice providers - consolidate to single UCaaS.",
+      "estimatedAnnualSavingsUSD": 53
+    },
+    {
+      "vendorName": "Zapier Inc.",
+      "annualSpendUSD": 167,
+      "department": "IT",
+      "description": "No-code automation (Zapier)",
+      "recommendation": "Optimize",
+      "rationale": "Audit zap volume vs plan.",
+      "estimatedAnnualSavingsUSD": 33
+    },
+    {
+      "vendorName": "Solarwinds, Inc",
+      "annualSpendUSD": 166,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 50
+    },
+    {
+      "vendorName": "Xenon Savjetovanje D.O.O.",
+      "annualSpendUSD": 164,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 49
+    },
+    {
+      "vendorName": "Floom Ltd",
+      "annualSpendUSD": 162,
+      "department": "Real Estate",
+      "description": "Office plants / florist",
+      "recommendation": "Optimize",
+      "rationale": "Nice-to-have; cap budget.",
+      "estimatedAnnualSavingsUSD": 49
+    },
+    {
+      "vendorName": "Notino S.R.O.",
+      "annualSpendUSD": 161,
+      "department": "Marketing",
+      "description": "Creative stock / digital assets",
+      "recommendation": "Optimize",
+      "rationale": "Audit seat count.",
+      "estimatedAnnualSavingsUSD": 32
+    },
+    {
+      "vendorName": "Paint&Wine, Vl. Stevo Dosen",
+      "annualSpendUSD": 159,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 48
+    },
+    {
+      "vendorName": "Parcelforce Worldwide",
+      "annualSpendUSD": 155,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 31
+    },
+    {
+      "vendorName": "Advena",
+      "annualSpendUSD": 154,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 46
+    },
+    {
+      "vendorName": "Hrvatski Nezavisnici Izvoznici Softvera",
+      "annualSpendUSD": 154,
+      "department": "IT",
+      "description": "Local IT/data services",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail IT.",
+      "estimatedAnnualSavingsUSD": 39
+    },
+    {
+      "vendorName": "Monile J.D.O.O.",
+      "annualSpendUSD": 152,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 46
+    },
+    {
+      "vendorName": "Puzzle Promotion J.D.O.O.",
+      "annualSpendUSD": 143,
+      "department": "Marketing",
+      "description": "Event production",
+      "recommendation": "Optimize",
+      "rationale": "Event spend - bundle to AOR.",
+      "estimatedAnnualSavingsUSD": 43
+    },
+    {
+      "vendorName": "ZagrebaäKi Holding D.O.O.",
+      "annualSpendUSD": 143,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 43
+    },
+    {
+      "vendorName": "Event Ors",
+      "annualSpendUSD": 143,
+      "department": "Marketing",
+      "description": "Event production",
+      "recommendation": "Optimize",
+      "rationale": "Event spend - bundle to AOR.",
+      "estimatedAnnualSavingsUSD": 43
+    },
+    {
+      "vendorName": "Sportkart D.O.O.",
+      "annualSpendUSD": 141,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 42
+    },
+    {
+      "vendorName": "Interaction Design Foundation, Inc",
+      "annualSpendUSD": 138,
+      "department": "Engineering",
+      "description": "Designer training memberships",
+      "recommendation": "Optimize",
+      "rationale": "L&D - consolidate with central training budget.",
+      "estimatedAnnualSavingsUSD": 28
+    },
+    {
+      "vendorName": "(Blank)",
+      "annualSpendUSD": 137,
+      "department": "Other",
+      "description": "Individual contractor / blank",
+      "recommendation": "Optimize",
+      "rationale": "Validate contractor classification & active SOW.",
+      "estimatedAnnualSavingsUSD": 27
+    },
+    {
+      "vendorName": "Escape Art D.O.O.",
+      "annualSpendUSD": 133,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 40
+    },
+    {
+      "vendorName": "Fero-Term",
+      "annualSpendUSD": 131,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 39
+    },
+    {
+      "vendorName": "Ustanova Za Zdravstvenu Skrb P.P.",
+      "annualSpendUSD": 131,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 39
+    },
+    {
+      "vendorName": "Vistaprint",
+      "annualSpendUSD": 130,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 39
+    },
+    {
+      "vendorName": "Teb Poslovno Savjetovanje D.O.O.",
+      "annualSpendUSD": 129,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 39
+    },
+    {
+      "vendorName": "Illunis D.O.O.",
+      "annualSpendUSD": 128,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 38
+    },
+    {
+      "vendorName": "The Cook Kitchen",
+      "annualSpendUSD": 123,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 37
+    },
+    {
+      "vendorName": "Australian Taxation Office (Ato)",
+      "annualSpendUSD": 123,
+      "department": "G&A",
+      "description": "Regulatory / government fees",
+      "recommendation": "Optimize",
+      "rationale": "Statutory - minimal optimization possible.",
+      "estimatedAnnualSavingsUSD": 0
+    },
+    {
+      "vendorName": "Capitol Services",
+      "annualSpendUSD": 120,
+      "department": "Finance",
+      "description": "Corporate secretarial / entity management",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple corp-sec providers across jurisdictions. Consolidate to global provider (e.g., TMF/Vistra).",
+      "estimatedAnnualSavingsUSD": 24
+    },
+    {
+      "vendorName": "Bonus Opinio D.O.O.",
+      "annualSpendUSD": 120,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 36
+    },
+    {
+      "vendorName": "Dhl Express (Uk) Ltd",
+      "annualSpendUSD": 119,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 24
+    },
+    {
+      "vendorName": "Kat'S Kitchen D.O.O.",
+      "annualSpendUSD": 119,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 36
+    },
+    {
+      "vendorName": "Soho Kitchen Ltd",
+      "annualSpendUSD": 104,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 31
+    },
+    {
+      "vendorName": "Fortis Trade J.D.O.O.",
+      "annualSpendUSD": 95,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 29
+    },
+    {
+      "vendorName": "Till Trade D.O.O.",
+      "annualSpendUSD": 93,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 28
+    },
+    {
+      "vendorName": "Pret A Manger",
+      "annualSpendUSD": 92,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 28
+    },
+    {
+      "vendorName": "Axil Coffee Roasters",
+      "annualSpendUSD": 89,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 27
+    },
+    {
+      "vendorName": "Pepco Croatia D.O.O.",
+      "annualSpendUSD": 89,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 27
+    },
+    {
+      "vendorName": "Lemia D.O.O.",
+      "annualSpendUSD": 88,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 26
+    },
+    {
+      "vendorName": "Retriever Llc",
+      "annualSpendUSD": 88,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 26
+    },
+    {
+      "vendorName": "Meluba Limited",
+      "annualSpendUSD": 88,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 26
+    },
+    {
+      "vendorName": "London Waste Management",
+      "annualSpendUSD": 86,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 17
+    },
+    {
+      "vendorName": "Hilton Garden Inn - Zagreb City Hotels D.O.O.",
+      "annualSpendUSD": 82,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 25
+    },
+    {
+      "vendorName": "Lider Media D.O.O.",
+      "annualSpendUSD": 80,
+      "department": "Marketing",
+      "description": "Croatia media outlet",
+      "recommendation": "Optimize",
+      "rationale": "Re-evaluate PR placement value.",
+      "estimatedAnnualSavingsUSD": 24
+    },
+    {
+      "vendorName": "Uptime Robot Service Provider Ltd",
+      "annualSpendUSD": 78,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 23
+    },
+    {
+      "vendorName": "Mithras Consultants",
+      "annualSpendUSD": 77,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 23
+    },
+    {
+      "vendorName": "6Sense Insights Inc",
+      "annualSpendUSD": 76,
+      "department": "Marketing",
+      "description": "Account-based marketing platform",
+      "recommendation": "Terminate",
+      "rationale": "Minimal usage at $76 - likely orphaned subscription.",
+      "estimatedAnnualSavingsUSD": 76
+    },
+    {
+      "vendorName": "Ico",
+      "annualSpendUSD": 67,
+      "department": "G&A",
+      "description": "Regulatory / government fees",
+      "recommendation": "Optimize",
+      "rationale": "Statutory - minimal optimization possible.",
+      "estimatedAnnualSavingsUSD": 0
+    },
+    {
+      "vendorName": "Sportska Udruga Split",
+      "annualSpendUSD": 66,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 20
+    },
+    {
+      "vendorName": "Prezzee",
+      "annualSpendUSD": 64,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 19
+    },
+    {
+      "vendorName": "Inet Telecoms Ltd.",
+      "annualSpendUSD": 63,
+      "department": "IT",
+      "description": "VoIP / managed telecom",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple voice providers - consolidate to single UCaaS.",
+      "estimatedAnnualSavingsUSD": 19
+    },
+    {
+      "vendorName": "Wolt Enterprises Oy",
+      "annualSpendUSD": 62,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 19
+    },
+    {
+      "vendorName": "Platinum Office D.O.O.",
+      "annualSpendUSD": 62,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 19
+    },
+    {
+      "vendorName": "Snappy Snaps",
+      "annualSpendUSD": 59,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 18
+    },
+    {
+      "vendorName": "New Block D.O.O.",
+      "annualSpendUSD": 56,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 17
+    },
+    {
+      "vendorName": "Cayman Islands Government",
+      "annualSpendUSD": 56,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 17
+    },
+    {
+      "vendorName": "Officeworks",
+      "annualSpendUSD": 56,
+      "department": "IT",
+      "description": "Office supplies / electronics (AU)",
+      "recommendation": "Optimize",
+      "rationale": "Channel to approved procurement.",
+      "estimatedAnnualSavingsUSD": 11
+    },
+    {
+      "vendorName": "Click Send Pty Ltd",
+      "annualSpendUSD": 55,
+      "department": "IT",
+      "description": "SMS gateway (ClickSend)",
+      "recommendation": "Optimize",
+      "rationale": "Low spend; validate use.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "Kall Kwik Centre 565",
+      "annualSpendUSD": 55,
+      "department": "Marketing",
+      "description": "Branded merchandise / print",
+      "recommendation": "Optimize",
+      "rationale": "Consolidate promo merch to single vendor; cap budget.",
+      "estimatedAnnualSavingsUSD": 17
+    },
+    {
+      "vendorName": "Shilton Hospitality Llp",
+      "annualSpendUSD": 55,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 17
+    },
+    {
+      "vendorName": "Axosoft Gitkraken",
+      "annualSpendUSD": 54,
+      "department": "IT",
+      "description": "IT tooling / hosting / DNS / monitoring",
+      "recommendation": "Optimize",
+      "rationale": "Long tail IT SaaS; audit usage and consolidate.",
+      "estimatedAnnualSavingsUSD": 16
+    },
+    {
+      "vendorName": "Istra Wine",
+      "annualSpendUSD": 53,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 16
+    },
+    {
+      "vendorName": "Gophr",
+      "annualSpendUSD": 52,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 10
+    },
+    {
+      "vendorName": "Pan-Pek D.O.O.",
+      "annualSpendUSD": 50,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 15
+    },
+    {
+      "vendorName": "Uber *Eats",
+      "annualSpendUSD": 50,
+      "department": "Operations",
+      "description": "Food delivery (ad hoc)",
+      "recommendation": "Terminate",
+      "rationale": "Personal-style expense via T&E - enforce policy.",
+      "estimatedAnnualSavingsUSD": 40
+    },
+    {
+      "vendorName": "Fedex Express Uk Transportation Ltd",
+      "annualSpendUSD": 47,
+      "department": "Operations",
+      "description": "Logistics / shipping / courier",
+      "recommendation": "Consolidate",
+      "rationale": "Multiple couriers - consolidate to 1-2 global carriers (DHL + local).",
+      "estimatedAnnualSavingsUSD": 9
+    },
+    {
+      "vendorName": "Garden City D.O.O.",
+      "annualSpendUSD": 45,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 14
+    },
+    {
+      "vendorName": "Livingstone",
+      "annualSpendUSD": 41,
+      "department": "Other",
+      "description": "Uncategorized / low-value long-tail vendor",
+      "recommendation": "Optimize",
+      "rationale": "Long-tail vendor; validate ongoing need and consolidate.",
+      "estimatedAnnualSavingsUSD": 12
+    },
+    {
+      "vendorName": "Ekupi D.O.O.",
+      "annualSpendUSD": 40,
+      "department": "Operations",
+      "description": "Croatia local services vendor",
+      "recommendation": "Optimize",
+      "rationale": "Local long-tail vendor - validate ongoing need.",
+      "estimatedAnnualSavingsUSD": 12
+    },
+    {
+      "vendorName": "Farmacia - Specijalizirana Prodavaonica D.O.O.",
+      "annualSpendUSD": 36,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 11
+    },
+    {
+      "vendorName": "Cupcake Central (Life Is Sweet Bakery)",
+      "annualSpendUSD": 35,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 11
+    },
+    {
+      "vendorName": "Post Office Ltd",
+      "annualSpendUSD": 32,
+      "department": "Operations",
+      "description": "UK postal services",
+      "recommendation": "Optimize",
+      "rationale": "Use franking via consolidated mail.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "Currys Pc World",
+      "annualSpendUSD": 30,
+      "department": "IT",
+      "description": "Retail electronics (ad hoc)",
+      "recommendation": "Terminate",
+      "rationale": "Procure via global IT contract, not retail.",
+      "estimatedAnnualSavingsUSD": 15
+    },
+    {
+      "vendorName": "Brodomerkur D.D.",
+      "annualSpendUSD": 29,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 9
+    },
+    {
+      "vendorName": "Sport Vision D.O.O.",
+      "annualSpendUSD": 26,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 8
+    },
+    {
+      "vendorName": "Harissa D.O.O.",
+      "annualSpendUSD": 21,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "Specijalisticka Ordinacija Medicine Rada I Sporta Ina Kardos",
+      "annualSpendUSD": 20,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "Specijalisticka Ordinacija Medicine Rada Helena Blazic",
+      "annualSpendUSD": 20,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "Ustanova Za Medicinu Rada I Sporta Dr. Novacki",
+      "annualSpendUSD": 20,
+      "department": "G&A",
+      "description": "Travel / hospitality / employee event",
+      "recommendation": "Optimize",
+      "rationale": "Channel through Navan with policy enforcement; cap discretionary venue spend.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "M&S Simply Food",
+      "annualSpendUSD": 19,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 6
+    },
+    {
+      "vendorName": "Bakemono Bakers Melbourne",
+      "annualSpendUSD": 18,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 5
+    },
+    {
+      "vendorName": "Coles",
+      "annualSpendUSD": 18,
+      "department": "Operations",
+      "description": "Office catering / food & beverage",
+      "recommendation": "Consolidate",
+      "rationale": "Fragmented catering vendors - consolidate to 1-2 per location; cap per-head spend.",
+      "estimatedAnnualSavingsUSD": 5
+    }
+  ]
+}

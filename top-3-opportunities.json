@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "totalEstimatedSavingsUSD": 1321680,
+    "asPercentOfTotalSpend": 16.8
+  },
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Consolidate Salesforce + Cloud Stack (FinOps + License Audit)",
+      "description": "Salesforce alone is $3.1M (the single largest line item). Combined with AWS (split across two billing entities), Cloudcrossing reseller margin, Microsoft, Google Workspace, and Adobe, the consolidated cloud & top-SaaS footprint exceeds $3.5M. Renegotiate Salesforce enterprise agreement at renewal (audit unused seats, downgrade non-power users from EE to PE, eliminate duplicate clouds), consolidate AWS billing under a single Organization with EDP + Savings Plans, eliminate Cloudcrossing reseller margin by going direct or rebidding, and reclaim inactive M365/Workspace/Adobe seats.",
+      "affectedVendors": [
+        "Salesforce Uk Ltd-Uk",
+        "Amazon Web Services Llc",
+        "Amazon Web Services Inc.",
+        "Cloudcrossing Bvba",
+        "Cloud Technology Solutions Ltd",
+        "Microsoft Ireland Operations Limited",
+        "Google Ireland Limited",
+        "Adobe Systems Software",
+        "HubSpot Ireland Limited"
+      ],
+      "estimatedAnnualSavingsUSD": 770632,
+      "implementationTimeline": "6-9 months (aligned to Salesforce renewal cycle); AWS EDP & license audit can begin in 30 days"
+    },
+    {
+      "rank": 2,
+      "title": "Rationalize Real Estate & Flex-Office Footprint",
+      "description": "Real estate is the second-largest category, dominated by overlapping flex-office providers (WeWork SG, TOG UK, GPT Space, Innovent India, Common Desk, Work Easy Space, Weking, Veniture) plus the Zagrebtower HQ lease and JLL/CBRE. Post-acquisition, designate a single global FM/flex partner, rightsize by post-hybrid utilization (typical 30-50% reduction in flex spend), and renegotiate the HQ lease at next break clause.",
+      "affectedVendors": [
+        "Tog Uk Properties Limited",
+        "Zagrebtower D.O.O.",
+        "Innovent Spaces Private Limited",
+        "Weking D.O.O.",
+        "Gpt Space & Co",
+        "Wework Singapore Pte. Ltd.",
+        "Work Easy Space Solutions Private Limited",
+        "Common Desk, Llc",
+        "Cbre Limited",
+        "Jones Lang Lasalle (Nsw) Pty Ltd",
+        "Veniture D.O.O."
+      ],
+      "estimatedAnnualSavingsUSD": 280763,
+      "implementationTimeline": "6-12 months (driven by lease break dates); flex office can be rationalized in 60-90 days"
+    },
+    {
+      "rank": 3,
+      "title": "Consolidate Professional Services, Insurance & Legal Panels",
+      "description": "Three fragmented categories with classic consolidation upside: (a) audit/tax/advisory spread across BDO, RSM, Grant Thornton, PwC, Crowe, Eurofast, 4i, Houlihan Lokey - consolidate to 1-2 firms via RFP; (b) health/life/workers comp insurance spread across Aetna, Bupa (x2), Cigna, Allianz (x2), Jensten, Care Health, ICICI, Mercer - re-broker to 1-2 carriers globally; (c) 15+ external law firms - establish a preferred panel of 2-3 firms with capped rates and DocuSign-native workflow.",
+      "affectedVendors": [
+        "Bdo Llp",
+        "Rsm Uk Corporate Finance Llp",
+        "Grant Thornton",
+        "Pricewaterhousecoopers Llp",
+        "Crowe Horwath Revizija D.O.O.",
+        "Aetna Life And Casualty Ltd",
+        "Bupa- Supplier",
+        "Bupa Australia",
+        "Cigna Sg",
+        "Allianz Australia Workers' Compensation (Victoria) Limited",
+        "Allianz Wa",
+        "Jensten Insurance Brokers",
+        "Care Health Insurance Company Limited",
+        "Icici Lombard Gic Ltd",
+        "Mercer Limited",
+        "Bisley Law Ltd",
+        "Pinsent Masons Mpillay Llp",
+        "Curzon Green Solicitors",
+        "Thomas Mansfield Solicitors Limited"
+      ],
+      "estimatedAnnualSavingsUSD": 270285,
+      "implementationTimeline": "3-6 months (audit RFP at FY-end; broker RFP within 60 days; legal panel within 90 days)"
+    }
+  ]
+}

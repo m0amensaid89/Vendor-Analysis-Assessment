@@ -1,0 +1,206 @@
+{
+  "totalSpend": 7887359,
+  "totalSavings": 1803088,
+  "byDept": {
+    "Sales": 3211624,
+    "G&A": 638145,
+    "Finance": 901888,
+    "Real Estate": 1045463,
+    "IT": 666379,
+    "HR": 761363,
+    "Other": 100618,
+    "Marketing": 312409,
+    "Operations": 211892,
+    "Engineering": 37578
+  },
+  "byRec": {
+    "Optimize": 4713539,
+    "Consolidate": 3125592,
+    "Terminate": 48228
+  },
+  "top10": [
+    {
+      "name": "Salesforce Uk Ltd-Uk",
+      "spend": 3117226,
+      "dept": "Sales",
+      "rec": "Optimize"
+    },
+    {
+      "name": "Navan (Tripactions Inc)",
+      "spend": 357984,
+      "dept": "G&A",
+      "rec": "Consolidate"
+    },
+    {
+      "name": "Bdo Llp",
+      "spend": 343081,
+      "dept": "Finance",
+      "rec": "Consolidate"
+    },
+    {
+      "name": "Tog Uk Properties Limited",
+      "spend": 263821,
+      "dept": "Real Estate",
+      "rec": "Consolidate"
+    },
+    {
+      "name": "Cloudcrossing Bvba",
+      "spend": 208675,
+      "dept": "IT",
+      "rec": "Optimize"
+    },
+    {
+      "name": "Zagrebtower D.O.O.",
+      "spend": 183754,
+      "dept": "Real Estate",
+      "rec": "Optimize"
+    },
+    {
+      "name": "Innovent Spaces Private Limited",
+      "spend": 147348,
+      "dept": "Real Estate",
+      "rec": "Consolidate"
+    },
+    {
+      "name": "Weking D.O.O.",
+      "spend": 144093,
+      "dept": "Real Estate",
+      "rec": "Consolidate"
+    },
+    {
+      "name": "Jensten Insurance Brokers",
+      "spend": 142700,
+      "dept": "HR",
+      "rec": "Consolidate"
+    },
+    {
+      "name": "Gpt Space & Co",
+      "spend": 133507,
+      "dept": "Real Estate",
+      "rec": "Consolidate"
+    }
+  ],
+  "realEstateGroup": {
+    "spend": 1045463,
+    "savings": 280763,
+    "count": 19
+  },
+  "insuranceGroup": {
+    "spend": 388810,
+    "savings": 70682,
+    "count": 14
+  },
+  "profServicesGroup": {
+    "spend": 774349,
+    "savings": 199603,
+    "count": 22
+  },
+  "cloudItGroup": {
+    "spend": 3536663,
+    "savings": 708637,
+    "count": 8
+  },
+  "duplicates": [
+    {
+      "key": "navan",
+      "vendors": [
+        "Navan (Tripactions Inc)",
+        "Navan, Inc"
+      ]
+    },
+    {
+      "key": "amazon",
+      "vendors": [
+        "Amazon Web Services Llc",
+        "Amazon Web Services Inc.",
+        "Amazon (Aus)"
+      ]
+    },
+    {
+      "key": "hrvatski",
+      "vendors": [
+        "Hrvatski Telekom D.D.",
+        "Hrvatski Nezavisnici Izvoznici Softvera"
+      ]
+    },
+    {
+      "key": "grad",
+      "vendors": [
+        "Grad Zagreb, Gradski Ured Za Prostorno Ureä‘Enje,..",
+        "Grad Split"
+      ]
+    },
+    {
+      "key": "catering",
+      "vendors": [
+        "Catering Muring",
+        "Catering Iviä‡ D.O.O."
+      ]
+    },
+    {
+      "key": "studentski",
+      "vendors": [
+        "Studentski Centar - Split",
+        "Studentski Centar Karlovac"
+      ]
+    },
+    {
+      "key": "obrt",
+      "vendors": [
+        "Obrt Sjaj Sunca",
+        "Obrt Za Ugostiteljstvo Mirakul"
+      ]
+    },
+    {
+      "key": "allianz",
+      "vendors": [
+        "Allianz Australia Workers' Compensation (Victoria) Limited",
+        "Allianz Wa"
+      ]
+    },
+    {
+      "key": "acclime",
+      "vendors": [
+        "Acclime Corporate Services",
+        "Acclime Usa, Inc"
+      ]
+    },
+    {
+      "key": "australian",
+      "vendors": [
+        "Australian Payroll Professionals Pty Ltd",
+        "Australian Taxation Office (Ato)"
+      ]
+    },
+    {
+      "key": "apple",
+      "vendors": [
+        "Apple Retail Uk Ltd",
+        "Apple Pty Ltd",
+        "Apple Distribution International Ltd",
+        "Apple - Amer"
+      ]
+    },
+    {
+      "key": "hotel",
+      "vendors": [
+        "Hotel Zonar",
+        "Hotel Laguna D.D."
+      ]
+    },
+    {
+      "key": "ustanova",
+      "vendors": [
+        "Ustanova Za Zdravstvenu Skrb P.P.",
+        "Ustanova Za Medicinu Rada I Sporta Dr. Novacki"
+      ]
+    },
+    {
+      "key": "specijalisticka",
+      "vendors": [
+        "Specijalisticka Ordinacija Medicine Rada I Sporta Ina Kardos",
+        "Specijalisticka Ordinacija Medicine Rada Helena Blazic"
+      ]
+    }
+  ]
+}
